@@ -444,7 +444,6 @@ export const posts: Post[] = [
       "sewer camera inspection Seattle",
       "sewer scope Seattle",
       "sewer line camera inspection",
-      "sewer inspection before buying a house",
       "sewer line problems Seattle",
     ],
     relatedServices: ["sewer-inspection", "hydro-jetting", "trenchless-sewer-repair", "sewer-replacement"],
@@ -498,7 +497,7 @@ export const posts: Post[] = [
       },
       {
         type: "p",
-        text: "**Buying or selling a home with an older sewer line** and no inspection history. A pre-purchase scope can catch problems no walkthrough would, and you keep the footage for the purchase decision or an insurance claim.",
+        text: "**Buying or selling a home with an older sewer line** and no inspection history. A pre-purchase scope can catch problems no walkthrough would, and you keep the footage for the purchase decision or an insurance claim. Our guide to [scoping the sewer before you buy](/blog/sewer-inspection-before-buying-a-house-seattle) covers timing and cost.",
       },
       {
         type: "p",
@@ -833,6 +832,133 @@ export const posts: Post[] = [
       {
         q: "Can a water service line be replaced without digging up the whole yard?",
         a: "Often, yes. Trenchless methods can cut down excavation, but whether they fit depends on the pipe's condition, route, access and site conditions.",
+      },
+    ],
+  },
+  {
+    slug: "sewer-inspection-before-buying-a-house-seattle",
+    title: "Buying an Older Seattle Home? Scope the Sewer First",
+    metaTitle: "Sewer Inspection Before Buying a House in Seattle",
+    metaDescription:
+      "A standard home inspection skips the sewer line. Here's why a sewer inspection before buying a house in Seattle belongs on your checklist.",
+    excerpt:
+      "The general inspection came back clean, but it never looked inside the sewer line. Here is why a scope is worth adding, when to book it and what it costs.",
+    category: "Homeowner guide",
+    publishedAt: "2026-12-01",
+    cover: {
+      src: "/blog/sewer-inspection-before-buying-a-house-seattle/scope-the-sewer-first.webp",
+      alt: "Illustration of a house with its sewer line running underground to the street and a camera marker on the line, with the headline buying an older Seattle home? Scope the sewer first",
+    },
+    shareImage: "/blog/sewer-inspection-before-buying-a-house-seattle/scope-the-sewer-first-share.jpg",
+    takeaways: [
+      "InterNACHI's home inspection standards do not require inspectors to inspect underground utilities, and the sewer line runs underground.",
+      "Book the scope as soon as your offer is accepted, so it fits inside the inspection period with time left to act.",
+      "Angi's Seattle data puts a standard camera inspection at $220 to $440, with HD and specialty cameras costing more.",
+    ],
+    keywords: [
+      "sewer inspection before buying a house Seattle",
+      "sewer scope before buying a house",
+      "pre-purchase sewer scope Seattle",
+      "sewer scope Seattle",
+      "sewer camera inspection cost Seattle",
+      "home inspection contingency Washington",
+    ],
+    relatedServices: ["sewer-inspection", "trenchless-sewer-repair", "hydro-jetting", "sewer-replacement"],
+    relatedLocations: ["seattle-wa", "tukwila-wa", "renton-wa", "bellevue-wa", "tacoma-wa", "federal-way-wa"],
+    body: [
+      {
+        type: "p",
+        text: "You found a house you like in one of Seattle's older neighborhoods. The general inspector has come and gone, and the report looks clean enough to move forward. What that inspection almost certainly did not look inside is the sewer line that runs from the house to the street.",
+      },
+      {
+        type: "p",
+        text: "A general home inspector is not required to inspect that line. Here is why a sewer inspection before buying a house in Seattle is worth booking on its own, when to fit it into your timeline, and what it tends to cost.",
+      },
+      { type: "h2", id: "not-automatic", text: "Why a sewer inspection is not part of a standard home inspection" },
+      {
+        type: "p",
+        text: "Many home inspectors follow the [InterNACHI Standards of Practice](https://www.nachi.org/sop.htm), and those standards are clear about what is out of scope. The inspector is not required to inspect \"underground utilities\" or \"underground items,\" and the sewer lateral runs underground. [InterNACHI's page on sewer scopes](https://nachi.org/sewer-scope-inspection.htm) says it directly: a sewer scope \"is not required by InterNACHI's Home Inspection Standards of Practice,\" and many inspectors offer it as a separate add-on.",
+      },
+      {
+        type: "figure",
+        src: "/blog/sewer-inspection-before-buying-a-house-seattle/what-a-home-inspection-skips.webp",
+        alt: "A general home inspection covers visible items like a cracked foundation or an aging water heater, while the sewer line running underground from the house to the street is outside InterNACHI's standards of practice",
+        caption: "A walkthrough sees what is visible. The sewer line is underground, and only a camera sees inside it.",
+      },
+      {
+        type: "p",
+        text: "That is not a gap in your inspector's work. It is simply outside what a general inspection is built to check. A walkthrough can flag a cracked foundation or an aging water heater because those are visible. A sewer line runs underground for the length of the yard, and the only way to see inside it is with a camera.",
+      },
+      { type: "h2", id: "what-it-finds", text: "What a sewer scope actually finds" },
+      {
+        type: "p",
+        text: "A sewer scope is a camera run down the line from an existing cleanout, the same process we use for [sewer camera inspections](/services/sewer-inspection) across Seattle. The footage shows whether the pipe is sound, cracked, bellied, full of roots or partly collapsed, and it shows which pipe material is actually in the ground. Our guide to [what a sewer camera inspection shows](/blog/sewer-camera-inspection-seattle) goes deeper on the findings, and our guide to [clay, cast iron and Orangeburg pipe](/blog/clay-cast-iron-orangeburg-pipe-seattle) explains why the material matters, since a home's age alone does not tell you which one is under the yard.",
+      },
+      {
+        type: "figure",
+        src: "/blog/sewer-inspection-before-buying-a-house-seattle/what-the-camera-shows.webp",
+        alt: "Five pipe conditions a sewer scope camera shows: sound, cracked, bellied, root-choked and partly collapsed, plus whether the pipe is clay, cast iron or Orangeburg",
+        caption: "The camera also shows which pipe material is under the yard.",
+      },
+      {
+        type: "p",
+        text: "For a buyer, the point is simple: the scope turns an unknown into a known before you own the house. A line with years of life left changes nothing about the deal. A line that is already failing is something you want to know about before closing, not after.",
+      },
+      { type: "h2", id: "when-to-schedule", text: "When to schedule it so it fits your timeline" },
+      {
+        type: "p",
+        text: "A Washington purchase and sale agreement usually includes an inspection period, and [most buyers give themselves 7 to 10 days](https://www.sammamishmortgage.com/how-a-home-inspection-contingency-works-in-washington) to use it. The exact window is whatever your agreement says. A sewer scope needs to happen inside that window, alongside the general inspection, not after it.",
+      },
+      {
+        type: "figure",
+        src: "/blog/sewer-inspection-before-buying-a-house-seattle/scope-inside-the-inspection-window.webp",
+        alt: "Timeline of a Washington inspection period of typically 7 to 10 days: offer accepted, the general inspection and sewer scope inside the same window, then time left to negotiate a repair, a credit or a price adjustment",
+        caption: "Book the scope the day your offer is accepted, not after the general inspection.",
+      },
+      {
+        type: "p",
+        text: "Pre-purchase scopes are one of the most common reasons we get called, and we can usually book them same-day or next-day. Line up the scope as soon as your offer is accepted, so there is still time on the clock to negotiate a repair, a credit or a price adjustment if the footage turns something up.",
+      },
+      { type: "h2", id: "what-it-costs", text: "What a sewer scope costs in Seattle" },
+      {
+        type: "p",
+        text: "[Angi's Seattle cost data](https://www.angi.com/articles/sewer-camera-inspection-cost/wa/seattle) breaks the price down by camera type. A standard camera, a basic visual check with no recording, runs **$220 to $440**. An HD camera runs **$440 to $870** and may include a recording and a report. Specialty cameras, such as 360-degree or self-leveling units or ones made for unusual pipe materials, run **$870 or more**. Across all job types, Angi's Seattle range is $451 to $3,342, with an average of $1,781.",
+      },
+      {
+        type: "figure",
+        src: "/blog/sewer-inspection-before-buying-a-house-seattle/what-a-sewer-scope-costs.webp",
+        alt: "Seattle sewer camera inspection cost by camera type from Angi: standard $220 to $440, HD $440 to $870, specialty $870 or more, and who pays for a failing line found before closing versus after closing",
+        caption: "Found before closing, it is something to negotiate. Found after closing, it is your repair.",
+      },
+      {
+        type: "p",
+        text: "The price within each tier moves with the length of the run, the access point and the pipe material, so we quote on the actual property rather than a flat rate. Weighed against that, a failing line found after closing is entirely your repair, on your schedule and your budget, with no seller left to negotiate with. If the scope does turn up a defect, [trenchless sewer repair](/services/trenchless-sewer-repair) can often fix it without a trench down the yard, using small excavations at the access points instead.",
+      },
+      { type: "h2", id: "get-help", text: "Need a sewer scope before you close?" },
+      {
+        type: "callout",
+        title: "Get the footage before your inspection window closes",
+        text: "Gary's Pipelining & Drain Cleaning offers pre-purchase sewer scopes across [Seattle](/service-area/seattle-wa), [Tacoma](/service-area/tacoma-wa), [Bellevue](/service-area/bellevue-wa), [Renton](/service-area/renton-wa), [Tukwila](/service-area/tukwila-wa) and [Federal Way](/service-area/federal-way-wa). See what a [sewer inspection](/services/sewer-inspection) includes, or call to get a scope booked.",
+        phone: { label: "(206) 535-8460", href: "tel:+12065358460" },
+      },
+    ],
+    faqTitle: "Pre-purchase sewer scope questions",
+    faqs: [
+      {
+        q: "Does a standard home inspection include the sewer line?",
+        a: "No. InterNACHI's Standards of Practice do not require inspectors to inspect underground utilities or underground items, and a sewer scope is an optional add-on that many inspectors offer separately.",
+      },
+      {
+        q: "Will a sewer scope fit inside my inspection period?",
+        a: "Usually, yes. Many Washington buyers have 7 to 10 days, and pre-purchase scopes can usually be booked same-day or next-day, so there is normally time to get the footage back and act on it. Check the deadline in your own agreement.",
+      },
+      {
+        q: "What does a sewer scope cost in Seattle?",
+        a: "Angi's Seattle data puts a standard camera inspection at $220 to $440, an HD camera at $440 to $870, and specialty cameras at $870 or more. The price moves with the length of the line, the access point and the pipe material.",
+      },
+      {
+        q: "What happens if the scope finds a problem?",
+        a: "You get the video and a written report first, with no obligation to book anything. Depending on what it shows, the fix is usually a cleaning, a trenchless repair through the existing access point, or a full replacement, and you can take the findings into your negotiation with the seller.",
       },
     ],
   },
