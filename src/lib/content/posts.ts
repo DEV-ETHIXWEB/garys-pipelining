@@ -962,6 +962,203 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "sewer-backup-when-it-rains-seattle",
+    title: "Sewer Backup When It Rains in Seattle: Causes & What to Do",
+    metaTitle: "Sewer Backup When It Rains in Seattle: Causes & Fixes",
+    metaDescription:
+      "Sewer backing up during heavy Seattle rain? Understand infiltration, inflow, side sewer problems and what homeowners should do next.",
+    excerpt:
+      "Your sewer line works fine, then backs up after heavy rain. The storm may be the trigger, not the root cause. Here is what to check and what to do.",
+    category: "Homeowner guide",
+    publishedAt: "2026-12-08",
+    cover: {
+      src: "/blog/sewer-backup-when-it-rains-seattle/heavy-rain-sewer-backup.webp",
+      alt: "Illustration of heavy rain soaking the ground, groundwater entering a cracked sewer pipe, roots restricting the flow and wastewater backing up through a floor drain",
+    },
+    shareImage: "/blog/sewer-backup-when-it-rains-seattle/heavy-rain-sewer-backup-share.jpg",
+    takeaways: [
+      "Heavy rain is often the trigger, not the root cause, of a sewer backup.",
+      "Groundwater through cracks, stormwater through connections and narrowed pipes can each contribute.",
+      "During a backup, stop using water, call a plumber and report it to SPU at (206) 386-1800.",
+    ],
+    keywords: [
+      "sewer backup when it rains in Seattle",
+      "sewer backing up during heavy rain",
+      "Seattle sewer backup",
+      "side sewer backup",
+      "sewer line groundwater infiltration",
+      "sewer camera inspection Seattle",
+    ],
+    relatedServices: ["sewer-inspection", "drain-cleaning", "trenchless-sewer-repair", "hydro-jetting"],
+    relatedLocations: ["seattle-wa", "tukwila-wa", "renton-wa", "bellevue-wa", "tacoma-wa", "federal-way-wa"],
+    body: [
+      {
+        type: "p",
+        text: "A sewer backup when it rains in Seattle may appear suddenly. Your sewer line handles everyday wastewater normally, then backs up after heavy rain. A toilet gurgles, the shower drains slowly, or wastewater appears at a basement floor drain.",
+      },
+      {
+        type: "p",
+        text: "The storm may be the trigger, not the root cause. Heavy rain can expose weaknesses such as cracked joints, improper stormwater connections, or pipes narrowed by roots and debris.",
+      },
+      { type: "h2", id: "why-rain-affects-your-sewer", text: "Why Seattle rain can affect your sewer" },
+      {
+        type: "p",
+        text: "Seattle has combined, separated and partially separated sewer systems. Combined systems carry stormwater and wastewater together; separated systems keep them apart. In partially separated areas, household wastewater and roof runoff may share a pipe.",
+      },
+      {
+        type: "p",
+        text: "According to [Seattle Public Utilities (SPU)](https://www.seattle.gov/utilities/your-services/sewer-and-drainage/for-our-waters/reducing-combined-sewer-overflows), approximately one-third of Seattle has a combined sewer system. Heavy rain can contribute to overflows into local waterways. However, a combined sewer overflow is not the same as sewage backing up inside your home.",
+      },
+      { type: "h2", id: "three-ways-rain-contributes", text: "Three ways rain can contribute to a backup" },
+      {
+        type: "figure",
+        src: "/blog/sewer-backup-when-it-rains-seattle/three-ways-rain-causes-backups.webp",
+        alt: "Three ways rain contributes to sewer backups: groundwater entering a cracked pipe, rainwater entering through a downspout connection, and roots and debris reducing flow",
+        caption: "Infiltration, inflow and a restriction can each turn heavy rain into a backup.",
+      },
+      {
+        type: "p",
+        text: "**1. Infiltration: groundwater enters through defects.** Older clay, cast-iron or Orangeburg pipes can develop cracks, loose joints and deteriorated sections. After prolonged rain, rising groundwater can seep through these openings.",
+      },
+      {
+        type: "p",
+        text: "This extra water increases flow, which can overwhelm a pipe already narrowed by roots, grease or sediment. Learn more about [clay, cast-iron and Orangeburg sewer pipe materials](/blog/clay-cast-iron-orangeburg-pipe-seattle).",
+      },
+      {
+        type: "p",
+        text: "**2. Inflow: stormwater enters through a connection.** Inflow occurs when rainwater enters through a direct connection rather than a pipe defect. Sources can include downspouts, area drains or sump-pump connections.",
+      },
+      {
+        type: "p",
+        text: "In partially separated areas, roof runoff may share a pipe with household wastewater. Check the approved drainage arrangement with Seattle Public Utilities before changing any connections.",
+      },
+      {
+        type: "p",
+        text: "**3. A restriction leaves too little room for extra flow.** A sewer line does not have to be completely blocked to cause trouble. Roots, grease, wipes, sediment, misaligned joints or sagging sections can narrow the passage.",
+      },
+      {
+        type: "p",
+        text: "Normal household wastewater may still get through, but additional wet-weather flow can overwhelm the restricted section.",
+      },
+      { type: "h2", id: "side-sewer-or-public-main", text: "Is the problem in your side sewer or the public main?" },
+      {
+        type: "p",
+        text: "In Seattle, property owners generally maintain their private side sewer up to its connection with the public sewer main. Seattle Public Utilities maintains the public main. Some properties share a side sewer and may also share responsibility for its common section.",
+      },
+      {
+        type: "p",
+        text: "Several fixtures backing up together may indicate a downstream blockage. Recurring wet-weather problems make infiltration, inflow or capacity worth investigating.",
+      },
+      {
+        type: "p",
+        text: "If you experience a backup, contact a plumber and report the issue to Seattle Public Utilities at **(206) 386-1800**, its 24-hour emergency line. [SPU's sewer backup information](https://www.seattle.gov/utilities/your-services/sewer-and-drainage/side-sewers/backups) explains what homeowners should know and how to report potential problems. SPU can investigate potential public-main problems and provide information about side-sewer responsibility. Read our guide to [who owns and maintains a Seattle side sewer](/blog/side-sewer-seattle-who-owns-it).",
+      },
+      { type: "h2", id: "before-the-next-storm", text: "What to check before the next storm" },
+      {
+        type: "p",
+        text: "These checks can help identify trouble before heavy rain.",
+      },
+      {
+        type: "p",
+        text: "**Find the cleanout.** Locate it and keep its cap in place. Do not open it during an active backup because wastewater may escape.",
+      },
+      {
+        type: "p",
+        text: "**Understand your downspouts.** Find out where roof runoff goes. The correct arrangement varies by neighborhood and property.",
+      },
+      {
+        type: "p",
+        text: "**Ask about a backwater valve.** Some homes have one to help prevent sewage from flowing backward. Follow the manufacturer's maintenance instructions.",
+      },
+      {
+        type: "p",
+        text: "**Record the pattern.** Note when backups start, which fixtures are affected, how much rain has fallen and whether neighbors report similar problems.",
+      },
+      { type: "h2", id: "during-an-active-backup", text: "What to do during an active sewer backup" },
+      {
+        type: "p",
+        text: "If wastewater enters your home, protect people first.",
+      },
+      {
+        type: "p",
+        text: "**Stay clear of electrical hazards.** Turn off power to the affected area only if you can do so safely. Never enter standing water to reach electrical equipment.",
+      },
+      {
+        type: "p",
+        text: "**Stop using water.** Avoid flushing toilets, running sinks or operating washing machines.",
+      },
+      {
+        type: "p",
+        text: "**Call a qualified plumber.** Have the side sewer investigated for blockages or pipe damage.",
+      },
+      {
+        type: "p",
+        text: "**Contact Seattle Public Utilities.** Call (206) 386-1800 if you suspect a public sewer main or connection problem.",
+      },
+      {
+        type: "p",
+        text: "**Document the damage.** Photograph affected areas and keep cleanup invoices and repair records. If the backup resulted from a city sewer issue, you can [submit a damage claim to the City of Seattle](https://www.seattle.gov/city-finance/file-a-damage-claim). Reimbursement depends on the City's investigation and claim review.",
+      },
+      {
+        type: "p",
+        text: "**Keep children and pets away.** Sewage can contain harmful microorganisms, so contaminated areas need appropriate cleanup and disinfection.",
+      },
+      {
+        type: "p",
+        text: "Do not mechanically clear an unknown exterior blockage yourself. [Puget Sound Energy](https://www.pse.com/en/safety/natural-gas-safety) advises contacting its team before sewer clearing because natural gas lines can cross sewer lines, helping prevent damage and potential gas leaks.",
+      },
+      { type: "h2", id: "inspection-before-repair", text: "Why inspection should come before repair" },
+      {
+        type: "p",
+        text: "A backup is a symptom, not a diagnosis. A [sewer camera inspection](/services/sewer-inspection) can reveal roots, cracks, separated joints, deterioration or a sag where debris collects.",
+      },
+      {
+        type: "figure",
+        src: "/blog/sewer-backup-when-it-rains-seattle/what-a-camera-inspection-reveals.webp",
+        alt: "A technician runs a sewer camera through a pipe and finds root intrusion, a cracked or separated joint and a pipe sag",
+        caption: "The camera shows which problem is behind the backup.",
+      },
+      {
+        type: "p",
+        text: "If the pipe is completely blocked and filled with standing wastewater, the camera may not be able to inspect beyond the obstruction. The blockage may need to be cleared first.",
+      },
+      {
+        type: "p",
+        text: "At Gary's Pipelining, HD camera surveys help identify pipe conditions so homeowners can review findings and repair options.",
+      },
+      {
+        type: "p",
+        text: "If structural damage is present, cured-in-place pipe (CIPP) lining may be suitable. It rehabilitates an existing pipe from the inside without conventional full-length excavation. Suitability depends on the pipe's condition and extent of damage. See our [trenchless sewer repair options](/services/trenchless-sewer-repair).",
+      },
+      { type: "h2", id: "find-the-cause", text: "Find the cause before the next downpour" },
+      {
+        type: "callout",
+        title: "Backups every time it rains?",
+        text: "For recurring sewer problems, [contact Gary's Pipelining](/contact) to discuss a sewer inspection and the repair options available for your property.",
+        phone: { label: "(206) 535-8460", href: "tel:+12065358460" },
+      },
+    ],
+    faqTitle: "Rain and sewer backup questions",
+    faqs: [
+      {
+        q: "Why does my sewer back up only when it rains?",
+        a: "Rain is often the trigger, not the root cause. Groundwater can enter through cracks and loose joints, stormwater can enter through a connection, and a pipe already narrowed by roots, grease or sediment can run out of room for the extra flow.",
+      },
+      {
+        q: "Who do I call for a sewer backup in Seattle?",
+        a: "Contact a plumber and report the backup to Seattle Public Utilities at (206) 386-1800, its 24-hour emergency line. SPU can investigate potential problems in the public main.",
+      },
+      {
+        q: "Should I open the cleanout during a backup?",
+        a: "No. Keep the cap in place during an active backup, because wastewater may escape.",
+      },
+      {
+        q: "Can the pipe be repaired without digging it all up?",
+        a: "Sometimes. Cured-in-place pipe lining rehabilitates an existing pipe from the inside without full-length excavation, but whether it suits your line depends on the pipe's condition and the extent of damage.",
+      },
+    ],
+  },
 ];
 
 export function getPostBySlug(slug: string) {
