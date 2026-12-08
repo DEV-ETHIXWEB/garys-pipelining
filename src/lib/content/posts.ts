@@ -1159,6 +1159,205 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "pipe-bursting-vs-pipe-lining",
+    title: "Pipe Bursting vs Pipe Lining: How Gary's Decides Your Fix",
+    metaTitle: "Pipe Bursting vs Pipe Lining: How Gary's Decides",
+    metaDescription:
+      "Pipe bursting vs pipe lining comes down to pipe condition. See how Gary's Pipelining inspects your Seattle sewer to recommend the right trenchless fix.",
+    excerpt:
+      "The choice is not about picking the newer method. It comes down to the condition, slope and diameter of the pipe under your yard. Here is how to read it yourself.",
+    category: "Homeowner guide",
+    publishedAt: "2026-12-08",
+    cover: {
+      src: "/blog/pipe-bursting-vs-pipe-lining/pipe-bursting-or-lining.webp",
+      alt: "Cover graphic for pipe bursting vs pipe lining guide showing how Gary's Pipelining evaluates Seattle sewer lines",
+    },
+    shareImage: "/blog/pipe-bursting-vs-pipe-lining/pipe-bursting-or-lining-share.jpg",
+    takeaways: [
+      "Lining rebuilds inside a pipe that still holds its shape. Bursting replaces one that is collapsed, badly shifted or too small.",
+      "Neither method is zero-dig, but both avoid an open trench across your yard.",
+      "Seattle's side sewer loan program does not cover installing only a liner, so check before you sign.",
+    ],
+    keywords: [
+      "pipe bursting vs pipe lining",
+      "trenchless sewer repair Seattle",
+      "CIPP lining Seattle",
+      "cured-in-place pipe",
+      "pipe bursting Seattle",
+      "HDPE sewer pipe",
+      "side sewer repair Seattle",
+    ],
+    relatedServices: ["pipe-bursting", "trenchless-sewer-repair", "sewer-inspection", "hydro-jetting"],
+    relatedLocations: ["seattle-wa", "tukwila-wa", "renton-wa", "bellevue-wa", "tacoma-wa", "federal-way-wa"],
+    body: [
+      {
+        type: "p",
+        text: "A floor drain backs up for the second time in a month. A technician runs a camera down your side sewer, turns the monitor toward you, and points out cracks or roots forty feet under the front lawn. Hearing you can avoid an open trench across the yard is a relief, until you have to make sense of pipe bursting vs pipe lining on your own.",
+      },
+      {
+        type: "p",
+        text: "The choice between the two is not about personal preference or picking the newer method. It comes down to the physical condition, slope, and diameter of the buried pipe running from your house to the city main. Knowing what each method actually does lets you read the camera footage yourself and see why a crew recommends one over the other.",
+      },
+      { type: "h2", id: "how-pipe-bursting-vs-pipe-lining-actually-works", text: "How Pipe Bursting vs. Pipe Lining Actually Works" },
+      {
+        type: "p",
+        text: "Both methods are forms of trenchless repair, meaning crews rehabilitate or replace an underground sewer line without digging a long open trench across your lawn, driveway, or garden. Neither method is literally zero-digging, since crews still need small access points at one or both ends of the run, but the ground above the middle of the pipe stays intact.",
+      },
+      {
+        type: "p",
+        text: "The core difference is what happens to the old pipe.",
+      },
+      {
+        type: "p",
+        text: "**Pipe lining rebuilds inside the old pipe.** Also called CIPP, short for cured-in-place pipe, [trenchless sewer repair](/services/trenchless-sewer-repair) pulls or inverts a flexible, resin-saturated liner through the existing line. Crews inflate the liner against the host wall and cure it with hot water, steam, or UV light depending on the line, forming a smooth, jointless structural pipe inside the old one.",
+      },
+      {
+        type: "p",
+        text: "**Pipe bursting replaces the old pipe completely.** During [pipe bursting](/services/pipe-bursting), crews pull a pneumatic or static steel bursting head through the failing line on a cable. As the head moves forward, it fractures the old pipe outward into the surrounding soil and pulls a brand-new fused, jointless HDPE (high-density polyethylene) pipe directly into its place.",
+      },
+      {
+        type: "p",
+        text: "According to [NASSCO's pipe rehabilitation standards](https://nassco.org/trenchless-technology/rehabilitation/pipe-rehabilitation?scLang=en), CIPP lining has been used for more than 50 years to build a jointless pipe within a deteriorated host pipe, while pipe bursting is the only trenchless technology that can upsize an existing pipeline to meet higher flow demands.",
+      },
+      {
+        type: "figure",
+        src: "/blog/pipe-bursting-vs-pipe-lining/when-each-method-is-needed.webp",
+        alt: "Diagram showing pipe bursting vs pipe lining criteria and underground residential lateral conditions",
+        caption: "Lining needs a pipe that still holds its shape. Bursting replaces one that does not.",
+      },
+      { type: "h2", id: "when-pipe-lining-is-the-right-call", text: "When Pipe Lining Is the Right Call" },
+      {
+        type: "p",
+        text: "On its pipe bursting service page, Gary's Pipelining draws a plain boundary between the two methods: lining rebuilds a structurally intact pipe, while bursting replaces a pipe that is too damaged or undersized to line.",
+      },
+      {
+        type: "p",
+        text: "Because a liner uses the old pipe as its form while curing, a residential lateral is usually a strong candidate for CIPP lining when these conditions hold true:",
+      },
+      {
+        type: "p",
+        text: "**The host pipe still holds its shape.** Clay, cast iron, Orangeburg, and PVC pipes with hairline cracks, pinhole leaks, surface corrosion, or minor offset joints can usually be lined as long as the pipe has not collapsed.",
+      },
+      {
+        type: "p",
+        text: "**Tree roots are entering through joints.** Once crews clear roots, scale, and debris with hydro jetting, a high-pressure water cleaning process, a jointless liner eliminates the joints that roots exploit in the first place.",
+      },
+      {
+        type: "p",
+        text: "**The existing pipe diameter is already adequate.** A cured liner sits inside the old wall and slightly reduces the interior diameter. Because the smooth resin surface improves flow over rough cast iron or clay, that slight reduction rarely causes trouble if the original line is properly sized.",
+      },
+      {
+        type: "p",
+        text: "**The grade still drains downhill.** A liner follows the exact path of the existing pipe. If the line drains consistently without a deep sag holding standing water, lining preserves that slope and is typically completed in a single day through an existing cleanout or one or two small access pits.",
+      },
+      { type: "h2", id: "when-pipe-bursting-is-the-better-option", text: "When Pipe Bursting Is the Better Option" },
+      {
+        type: "p",
+        text: "When the buried pipe is too far gone to support a liner, or when your household needs a larger pipe, [pipe bursting](/services/pipe-bursting) is the honest answer.",
+      },
+      {
+        type: "p",
+        text: "Gary's crew moves away from lining and recommends pipe bursting when the camera shows any of these issues:",
+      },
+      {
+        type: "p",
+        text: "**Collapsed or crushed sections.** If a section of clay, concrete, or cast iron pipe has caved in or flattened under soil pressure, a liner cannot inflate properly through the obstruction. A bursting head breaks through the failed pipe and pulls a full-diameter HDPE replacement behind it.",
+      },
+      {
+        type: "p",
+        text: "**Severely shifted or root-shattered pipe.** An offset joint occurs when two pipe sections shift out of alignment, creating a sharp lip. Minor offsets can sometimes be lined, but heavy shifting or shattered walls leave no stable host pipe to line.",
+      },
+      {
+        type: "p",
+        text: "**Severe bellies that will not drain.** A belly is a low spot or sag where wastewater and solids pool. Because a liner simply mirrors the sag, severely bellied sections often require pipe bursting or targeted re-grading to restore reliable flow.",
+      },
+      {
+        type: "p",
+        text: "**Undersized sewer lines.** Older Seattle homes sometimes have narrow laterals that struggle after a remodel, an added bathroom, or a basement unit. Within limits, pipe bursting can pull in a larger-diameter replacement pipe in the same operation, something lining cannot do.",
+      },
+      {
+        type: "p",
+        text: "Pipe bursting requires two small access pits, one at each end of the section being replaced. Before any pit is dug in Washington, crews request an 811 underground utility locate, then reconnect branch lines and flow-test the new HDPE pipe before backfilling.",
+      },
+      { type: "h2", id: "how-garys-evaluates-your-line-before-recommending-either-one", text: "How Gary's Evaluates Your Line Before Recommending Either One" },
+      {
+        type: "p",
+        text: "No crew should guess between pipe bursting vs pipe lining over the phone or from a yard walk. Every job at Gary's starts with a full [sewer inspection](/services/sewer-inspection) using a self-leveling HD color camera so you see the exact same footage the technician sees.",
+      },
+      {
+        type: "p",
+        text: "If you have ever reviewed a [sewer inspection before buying a house in Seattle](/blog/sewer-inspection-before-buying-a-house-seattle), the evaluation looks familiar. During a repair scope, the crew checks four specific details:",
+      },
+      {
+        type: "p",
+        text: "**Pipe material and structural condition.** Confirming whether the line is clay, cast iron, Orangeburg, or PVC, and whether the walls can handle hydro jetting and lining.",
+      },
+      {
+        type: "p",
+        text: "**Exact depth and defect location.** Using a sonde transmitter, a locating beacon built into the camera head, to pinpoint cracks, roots, or collapses to the foot and measure depth from the surface.",
+      },
+      {
+        type: "p",
+        text: "**Access pit clearance and property boundaries.** Checking where the line runs under driveways, retaining walls, or sidewalks, and confirming whether the failure sits on a private or shared run. If you are unsure where private ownership stops in Seattle, see our guide on [who owns the side sewer under your yard](/blog/side-sewer-seattle-who-owns-it).",
+      },
+      {
+        type: "p",
+        text: "**Written report and video handoff.** Giving you the recorded video and a plain-language written summary so you can compare repair options without upsell pressure.",
+      },
+      {
+        type: "figure",
+        src: "/blog/pipe-bursting-vs-pipe-lining/how-pipe-defects-decide.webp",
+        alt: "Five sewer pipe defects found during a camera inspection showing lining candidates versus pipe bursting candidates",
+        caption: "Five common defects and the method each one points to.",
+      },
+      { type: "h2", id: "what-seattle-homeowners-should-know-about-cost-and-city-loans", text: "What Seattle Homeowners Should Know About Cost and City Loans" },
+      {
+        type: "p",
+        text: "In Seattle, [Seattle Public Utilities' side sewer care guide](https://www.seattle.gov/documents/Departments/SPU/Services/DrainageSewer/TakingCareofYourSewerPipe.pdf) puts ballpark trenchless repair costs at roughly $100 to $170 per foot for relining or pipe bursting, depending on site conditions, depth, and pipe length. SPU also recommends checking with at least three companies to compare costs, which is sensible advice even when you call us for a quote.",
+      },
+      {
+        type: "p",
+        text: "One local detail catches many homeowners off guard if they plan to use city financing. The [City of Seattle Side Sewer Assistance Program](https://www.seattle.gov/housing/homeowners/home-repair/side-sewer-assistance-program) offers interest-free repair loans for income-eligible homeowners with a broken or collapsed side sewer, but the program explicitly excludes \"installing only a liner.\" If you expect to apply for a city loan, confirm what repair scope qualifies before signing a contract.",
+      },
+      {
+        type: "figure",
+        src: "/blog/pipe-bursting-vs-pipe-lining/cost-and-loan-rules.webp",
+        alt: "Seattle trenchless sewer repair ballpark costs per foot and City of Seattle Side Sewer Assistance Program loan eligibility",
+        caption: "SPU's ballpark range and the city loan rule on liners.",
+      },
+      { type: "h2", id: "get-a-clear-answer-on-your-sewer-line", text: "Get a Clear Answer on Your Sewer Line" },
+      {
+        type: "p",
+        text: "If your main line keeps backing up or an inspection flagged damage under your yard, start with real HD camera footage instead of a guess. Gary's Pipelining and Drain Cleaning, LLC is based in Tukwila and serves homeowners across Seattle, Tukwila, Renton, Bellevue, Tacoma, and Federal Way with 24/7 emergency dispatch, [sewer inspection](/services/sewer-inspection), [trenchless sewer repair](/services/trenchless-sewer-repair), and [pipe bursting](/services/pipe-bursting).",
+      },
+      {
+        type: "callout",
+        title: "Lining or bursting? Find out for sure.",
+        text: "Call (206) 535-8460 for a free estimate and a plain-language recommendation based on what is actually inside your pipe.",
+        phone: { label: "(206) 535-8460", href: "tel:+12065358460" },
+      },
+    ],
+    faqTitle: "Pipe bursting and pipe lining questions",
+    faqs: [
+      {
+        q: "Does pipe lining make my sewer pipe too narrow?",
+        a: "A liner adds a thin structural layer inside the existing pipe, slightly reducing the interior diameter. Because the cured resin wall is smooth and jointless, flow typically stays strong if the original pipe was already properly sized. If your sewer line is undersized, pipe bursting is the better call because it can maintain or increase pipe diameter.",
+      },
+      {
+        q: "Do pipe bursting and pipe lining really require zero digging?",
+        a: "No. Both trenchless methods avoid digging an open trench across your yard or driveway, but crews still need access. CIPP lining works through an existing cleanout or one or two small access pits, while pipe bursting requires two small access pits, one at each end of the replaced run.",
+      },
+      {
+        q: "How long do pipe lining and pipe bursting take on a residential line?",
+        a: "A standard residential CIPP lining job is typically inspected, cleaned, lined, and cured in a single visit. Pipe bursting timelines depend on pipe length, depth, pit excavation, and branch reconnections, which the crew maps out after the camera inspection.",
+      },
+      {
+        q: "Can you tell whether I need pipe bursting or pipe lining without a camera inspection?",
+        a: "No. Symptoms like slow drains, gurgling toilets, or recurring backups look identical from inside the house whether a pipe has root intrusion at one joint or a collapsed section forty feet out. A camera inspection with sonde locating is the only way to choose the right method accurately.",
+      },
+    ],
+  },
 ];
 
 export function getPostBySlug(slug: string) {
