@@ -1358,6 +1358,139 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "sewer-line-repair-cost-seattle",
+    title: "Sewer Line Repair Cost in Seattle: What Actually Moves the Price",
+    metaTitle: "Sewer Line Repair Cost in Seattle | Gary's Pipelining",
+    metaDescription:
+      "Seattle sewer line repair costs vary by method, pipe length, depth, permits, and restoration. Learn what drives an estimate and how to compare quotes.",
+    excerpt:
+      "Two homes on the same block can get very different sewer repair quotes. Here is what actually moves the price, and how to compare estimates fairly.",
+    category: "Cost guide",
+    publishedAt: "2026-12-09",
+    cover: {
+      src: "/blog/sewer-line-repair-cost-seattle/sewer-repair-cost-factors.webp",
+      alt: "Infographic of the 7 factors that decide sewer repair cost in Seattle: repair method, pipe length, depth and access, permits and street work, pipe condition, restoration, and emergency timing",
+    },
+    shareImage: "/blog/sewer-line-repair-cost-seattle/sewer-repair-cost-factors-share.jpg",
+    takeaways: [
+      "There is no single Seattle sewer repair price: method, length, depth, permits, damage, restoration and timing all move it.",
+      "Seattle side sewer permits now come from SPU, and work in the street also needs an SDOT permit.",
+      "Compare quotes on the same scope: camera footage, method, permits, cleaning, restoration and warranty.",
+    ],
+    keywords: [
+      "sewer line repair cost Seattle",
+      "side sewer repair cost Seattle",
+      "sewer repair estimate",
+      "trenchless sewer repair Seattle",
+      "pipe bursting Seattle",
+      "CIPP lining Seattle",
+      "side sewer permit Seattle",
+    ],
+    relatedServices: ["sewer-inspection", "trenchless-sewer-repair", "pipe-bursting", "sewer-replacement"],
+    relatedLocations: ["seattle-wa", "tukwila-wa", "renton-wa", "bellevue-wa", "tacoma-wa", "federal-way-wa"],
+    body: [
+      {
+        type: "p",
+        text: "Two homes on the same Seattle block can receive very different sewer repair quotes, even when both contractors are being honest. One line may need a short repair through an access point; another may need replacement beneath a driveway or public street. The label is the same, but the scope is not.",
+      },
+      {
+        type: "p",
+        text: "To understand sewer line repair cost in Seattle, look beyond the final number. A useful estimate explains what is damaged, which method fits, and what the price includes.",
+      },
+      { type: "h2", id: "why-there-is-no-single-seattle-sewer-repair-price", text: "Why there is no single Seattle sewer repair price" },
+      {
+        type: "p",
+        text: "Cost depends on the pipe's condition and location, not simply the home's size or age. The main drivers are repair method, length, depth and access, permits, existing damage, restoration, and timing. A video inspection helps establish which factors apply.",
+      },
+      { type: "h2", id: "1-repair-method-lining-bursting-or-excavation", text: "1. Repair method: lining, bursting, or excavation" },
+      {
+        type: "p",
+        text: "Cured-in-place pipe (CIPP) lining places a resin-saturated liner inside the existing pipe and cures it. When the pipe is suitable, lining can address cracks, root intrusion, and offset joints without a trench along the entire run. Read about Gary's [trenchless sewer repair process](/services/trenchless-sewer-repair).",
+      },
+      {
+        type: "p",
+        text: "Pipe bursting replaces the old pipe by pulling a new one through its path while breaking apart the original. It may suit a line too damaged to line and generally uses access pits instead of a continuous trench. See [how pipe bursting works](/services/pipe-bursting).",
+      },
+      {
+        type: "p",
+        text: "Open-cut replacement exposes the pipe in a trench. It may be necessary when shallow depth, utility conflicts, or structural obstacles make trenchless work impractical. Gary's [sewer replacement options](/services/sewer-replacement) explain when the company considers excavation.",
+      },
+      {
+        type: "p",
+        text: "No method is automatically best or cheapest. The right choice depends on the inspection and site conditions.",
+      },
+      {
+        type: "figure",
+        src: "/blog/sewer-line-repair-cost-seattle/three-repair-methods.webp",
+        alt: "Three sewer repair methods compared: pipe lining installs a resin liner inside the old pipe, pipe bursting pulls a new pipe through the old path, and open-cut replacement digs out the damaged section",
+        caption: "Lining, bursting and open-cut replacement each fit different pipe conditions.",
+      },
+      { type: "h2", id: "2-pipe-length-depth-and-access", text: "2. Pipe length, depth, and access" },
+      {
+        type: "p",
+        text: "A longer sewer lateral generally requires more material, labor, and time. In Seattle, the side sewer can run from the building to the public sewer main, including beneath the street. Property owners generally own and maintain it up to, but not including, its connection to the main. Shared lines can involve shared responsibilities where neighboring pipes join. See the City's [side sewer guidance](https://www.seattle.gov/utilities/your-services/sewer-and-drainage/side-sewers) and Gary's explanation of [who owns a Seattle side sewer](/blog/side-sewer-seattle-who-owns-it).",
+      },
+      {
+        type: "p",
+        text: "Depth and access also affect labor. A shallow pipe near a cleanout is different from a deep line beneath a driveway, retaining wall, or mature tree. Tight access may require extra setup or excavation even when the damaged section is short.",
+      },
+      { type: "h2", id: "3-permits-and-public-right-of-way-work", text: "3. Permits and public right-of-way work" },
+      {
+        type: "p",
+        text: "Seattle requires a side sewer permit for repair work. Since October 1, 2025, Seattle Public Utilities (SPU) has issued these permits. If staging, excavation, or restoration takes place in the public right-of-way, a separate Seattle Department of Transportation (SDOT) side sewer permit is also required. Check the City's [side sewer permit information](https://www.seattle.gov/utilities/construction-resources/sewer-and-drainage/side-sewer-permits) and [SDOT right-of-way requirements](https://seattlegov.zendesk.com/hc/en-us/articles/1500004813821-SDOT-Right-of-Way-Work-Side-Sewer-FAQs).",
+      },
+      {
+        type: "p",
+        text: "Permits, inspections, traffic control, and street restoration can affect the total. Ask which approvals apply, who obtains them, and whether fees and related work are included.",
+      },
+      { type: "h2", id: "4-pipe-material-and-existing-damage", text: "4. Pipe material and existing damage" },
+      {
+        type: "p",
+        text: "Clay, cast iron, Orangeburg, and PVC can fail in different ways. Cracks, corrosion, roots, collapsed sections, and low spots that hold wastewater may call for different solutions. Material alone does not determine the repair; condition, shape, and location matter too. Gary's guide to [older sewer pipe materials](/blog/clay-cast-iron-orangeburg-pipe-seattle) explains why identifying the pipe is more useful than guessing from a home's age.",
+      },
+      {
+        type: "p",
+        text: "A line may also need cleaning before repair. Ask whether removing roots or buildup is included and why it is necessary.",
+      },
+      { type: "h2", id: "5-restoration-after-the-repair", text: "5. Restoration after the repair" },
+      {
+        type: "p",
+        text: "The estimate should account for what must be put back. Open-cut work may disturb concrete, pavers, landscaping, fencing, or a driveway, which can require separate restoration. Trenchless methods can reduce the area disturbed, although access pits still need attention. Compare quotes on the same basis: a lower price may exclude restoring your property.",
+      },
+      { type: "h2", id: "6-emergency-work-versus-planned-work", text: "6. Emergency work versus planned work" },
+      {
+        type: "p",
+        text: "A sewer backup cannot always wait. After-hours response or urgent scheduling may affect the price, depending on the contractor and work required. When an inspection identifies a problem before the line fails, scheduling ahead gives you time to compare options. Ask whether emergency dispatch, inspection, and repair are priced separately.",
+      },
+      { type: "h2", id: "how-to-compare-sewer-repair-quotes", text: "How to compare sewer repair quotes" },
+      {
+        type: "p",
+        text: "Ask for the camera footage and a written scope. Confirm the proposed method and why it fits. Check whether permits, inspections, traffic control, cleaning, excavation, and restoration are included. Ask what could trigger extra charges, what the warranty covers, and whether the price is fixed.",
+      },
+      {
+        type: "p",
+        text: "An inspection should make the estimate specific, not simply produce a sales recommendation. Gary's [sewer inspection service](/services/sewer-inspection) records the line and provides footage and a written summary. Learn more about [what a sewer camera inspection can reveal](/blog/sewer-camera-inspection-seattle).",
+      },
+      { type: "h2", id: "what-to-expect-from-garys-pipelining", text: "What to expect from Gary's Pipelining" },
+      {
+        type: "p",
+        text: "Gary's states that every estimate begins with an HD camera inspection and that customers receive the footage. The company describes its approach as trenchless first, with digging when the line or site requires it. It also advertises written, flat-rate estimates, with pricing agreed upon before work begins. Ask the team to explain the findings and options for your property.",
+      },
+      { type: "h2", id: "get-a-price-based-on-the-actual-pipe", text: "Get a price based on the actual pipe" },
+      {
+        type: "p",
+        text: "A meaningful estimate starts with evidence: where the damage is, how much pipe is affected, and what access, permits, and restoration the job requires.",
+      },
+      {
+        type: "callout",
+        title: "Get a price based on your actual pipe.",
+        text: "For an inspection and estimate, call (206) 535-8460 or [request a free estimate online](/contact).",
+        phone: { label: "(206) 535-8460", href: "tel:+12065358460" },
+      },
+    ],
+    faqs: [],
+  },
 ];
 
 export function getPostBySlug(slug: string) {

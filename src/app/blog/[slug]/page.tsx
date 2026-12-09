@@ -120,7 +120,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     <div className="bg-background">
       <ReadingProgress />
       <JsonLd data={blogPostingSchema(post)} />
-      <JsonLd data={faqSchema(post.faqs)} />
+      {post.faqs.length > 0 && <JsonLd data={faqSchema(post.faqs)} />}
       <JsonLd
         data={breadcrumbSchema([
           { name: "Home", url: siteConfig.url },
