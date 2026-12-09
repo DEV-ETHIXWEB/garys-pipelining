@@ -1491,6 +1491,168 @@ export const posts: Post[] = [
     ],
     faqs: [],
   },
+  {
+    slug: "sewer-scope-for-real-estate-agents-seattle",
+    title: "Sewer Scope for Real Estate Agents: A Seattle Guide",
+    metaTitle: "Sewer Scope for Real Estate Agents | Seattle Guide",
+    metaDescription:
+      "A sewer scope for real estate agents can uncover hidden pipe issues before closing. Learn what Seattle agents should know about findings and repairs.",
+    excerpt:
+      "A clean home inspection can still miss the side sewer. Here is when to recommend a scope, how to read the findings, and how to keep a sewer issue from derailing the deal.",
+    category: "Real estate guide",
+    publishedAt: "2026-12-09",
+    cover: {
+      src: "/blog/sewer-scope-for-real-estate-agents-seattle/what-a-sewer-scope-can-see.webp",
+      alt: "Illustration of a technician running a sewer camera from a Seattle house into the side sewer, with roots, a crack, an offset joint and a belly labelled along the pipe",
+    },
+    shareImage: "/blog/sewer-scope-for-real-estate-agents-seattle/what-a-sewer-scope-can-see-share.jpg",
+    takeaways: [
+      "SPU recommends inspecting the side sewer before buying, and the owner is responsible for it up to the public main.",
+      "Schedule the scope early in the inspection period so there is time for a second opinion or estimate.",
+      "A bad scope does not always mean digging: lining or pipe bursting may fit, and a written estimate gives both sides a real number.",
+    ],
+    keywords: [
+      "sewer scope for real estate agents",
+      "sewer scope Seattle",
+      "side sewer inspection before buying",
+      "sewer camera inspection Seattle",
+      "real estate sewer inspection",
+    ],
+    relatedServices: ["sewer-inspection", "trenchless-sewer-repair", "pipe-bursting", "sewer-replacement"],
+    relatedLocations: ["seattle-wa", "bellevue-wa", "renton-wa", "tukwila-wa"],
+    body: [
+      {
+        type: "p",
+        text: "A clean home inspection can still leave one costly system unseen. In Seattle, that system is often the side sewer running from the house to the public main. A buyer may love the property, then a camera finds roots, a shifted joint, or a damaged section underground.",
+      },
+      {
+        type: "p",
+        text: "That is why a **sewer scope for real estate agents** is worth understanding before the inspection contingency closes. It gives buyers evidence about a pipe they may be responsible for after closing and gives both sides time to respond before a repair question threatens the deal.",
+      },
+      {
+        type: "p",
+        text: "For a buyer-focused overview, see our guide to a [sewer inspection before buying a house in Seattle](/blog/sewer-inspection-before-buying-a-house-seattle).",
+      },
+      { type: "h2", id: "what-a-sewer-scope-actually-shows", text: "What a sewer scope actually shows" },
+      {
+        type: "p",
+        text: "A sewer scope is a video inspection of the wastewater line. A technician sends a camera through an accessible cleanout or other entry point and identifies defects such as root intrusion, cracks, offsets, bellies, or blockages.",
+      },
+      {
+        type: "p",
+        text: "Our [sewer inspection service](/services/sewer-inspection) uses a self-leveling HD camera and sonde locating to identify the position and depth of defects. Clients receive the footage and a plain-language summary.",
+      },
+      { type: "h2", id: "why-sewer-scopes-matter-in-seattle", text: "Why sewer scopes matter in Seattle" },
+      {
+        type: "p",
+        text: "[Seattle Public Utilities recommends having the side sewer inspected before purchasing a property](https://www.seattle.gov/utilities/your-services/sewer-and-drainage/side-sewers/maintenance). The property owner generally owns and maintains the side sewer to its connection with the public sewer main, including portions beyond the property line.",
+      },
+      {
+        type: "p",
+        text: "Older pipe materials, mature trees, soil movement, and years of use can affect a line. But age alone does not prove a pipe needs repair. An older line may still function well, while a newer one can have an offset, blockage, or installation issue.",
+      },
+      { type: "h2", id: "when-should-agents-recommend-a-sewer-scope", text: "When should agents recommend a sewer scope?" },
+      {
+        type: "p",
+        text: "A **sewer scope for real estate agents** becomes especially useful on resale purchases where the home is older, large trees sit near the sewer route, the seller has limited repair records, or the inspection reveals slow drains, gurgling, recurring clogs, or signs of a previous backup.",
+      },
+      {
+        type: "p",
+        text: "Schedule the scope within the inspection period. Waiting until the final days can create pressure if the camera uncovers something that needs a second opinion or estimate.",
+      },
+      { type: "h2", id: "how-to-read-the-sewer-scope-results", text: "How to read the sewer scope results" },
+      {
+        type: "p",
+        text: "Focus on three questions: Where is the defect? How severe is it? What repair, if any, is appropriate?",
+      },
+      {
+        type: "p",
+        text: "**Roots and blockages.** Light root intrusion or buildup may sometimes be addressed with cleaning. Significant roots can point to an opening, failed joint, or pipe defect that needs closer evaluation.",
+      },
+      {
+        type: "p",
+        text: "**Cracks, offsets, and bellies.** Cracks range from minor defects to structural damage. Offset joints can catch debris or let roots enter. Bellies are low sections where water and waste collect, and their significance depends on how much they affect flow.",
+      },
+      {
+        type: "p",
+        text: "**Collapse or severe deformation.** A collapsed or badly deformed section may require replacement.",
+      },
+      {
+        type: "figure",
+        src: "/blog/sewer-scope-for-real-estate-agents-seattle/common-sewer-scope-findings.webp",
+        alt: "Four common sewer scope findings: roots entering a joint, an offset joint, a belly holding water, and a severely damaged section",
+        caption: "For every finding, ask where it is, how bad it is, and what the next step should be.",
+      },
+      { type: "h2", id: "a-bad-scope-does-not-always-mean-a-dug-up-yard", text: "A bad scope does not always mean a dug-up yard" },
+      {
+        type: "p",
+        text: "Sewer repair does not automatically mean excavating the full line.",
+      },
+      {
+        type: "p",
+        text: "Our [trenchless sewer repair](/services/trenchless-sewer-repair) uses cured-in-place pipe lining when the host pipe is suitable. A resin-saturated liner is installed inside the existing pipe and cured to form a continuous new wall. For lines that cannot be lined, [pipe bursting](/services/pipe-bursting) can pull a replacement pipe through the old path using limited access points.",
+      },
+      {
+        type: "p",
+        text: "Some conditions, including certain collapses or severe grade problems, can still require excavation. In Seattle, structural side-sewer repairs require a [side-sewer permit](https://www.seattle.gov/utilities/construction-resources/sewer-and-drainage/side-sewer-permits), and work affecting the public right-of-way may require additional SDOT permitting. As of October 1, 2025, Seattle Public Utilities issues these permits.",
+      },
+      {
+        type: "figure",
+        src: "/blog/sewer-scope-for-real-estate-agents-seattle/not-every-repair-means-digging.webp",
+        alt: "Three sewer repair methods compared: pipe lining forms a new wall inside the old pipe, pipe bursting replaces the pipe through the existing path, and open-cut excavation when digging is needed",
+        caption: "Lining and bursting often avoid a full trench; open-cut is for when excavation is truly needed.",
+      },
+      { type: "h2", id: "how-agents-can-keep-a-sewer-issue-from-derailing-the-deal", text: "How agents can keep a sewer issue from derailing the deal" },
+      {
+        type: "p",
+        text: "Start with documentation, not assumptions. Get the video, written findings, and a repair estimate if work is recommended. A real number gives buyers and sellers something concrete to discuss.",
+      },
+      {
+        type: "figure",
+        src: "/blog/sewer-scope-for-real-estate-agents-seattle/sewer-problem-to-next-step.webp",
+        alt: "Four steps for real estate agents: scope the line, document the video and findings, get a repair estimate, then decide on a credit, repair or price change",
+        caption: "Evidence first, negotiation second.",
+      },
+      {
+        type: "p",
+        text: "The parties can then evaluate a repair credit, price adjustment, seller-completed repair, or another solution appropriate to the transaction. We diagnose by camera before quoting and provide written flat-rate estimates.",
+      },
+      {
+        type: "p",
+        text: "Agents and other professionals can also review our [contractor partnership program](/contractor-partnership) for priority scheduling and dedicated support.",
+      },
+      { type: "h2", id: "turn-a-sewer-surprise-into-a-solvable-problem", text: "Turn a sewer surprise into a solvable problem" },
+      {
+        type: "p",
+        text: "For a real estate transaction, a sewer scope should reduce uncertainty, not create it. The value comes from having clear evidence early enough to help buyers and sellers make a practical decision.",
+      },
+      {
+        type: "p",
+        text: "Gary's Pipelining & Drain Cleaning provides sewer camera inspections across the greater Seattle area with video documentation and plain-language findings. We currently offer a [$149 camera inspection](/coupons), subject to its posted terms and availability.",
+      },
+      {
+        type: "callout",
+        title: "Scope it before the contingency closes.",
+        text: "Call (206) 535-8460 or [request a free estimate](/contact) to schedule an inspection or get a repair recommendation based on what the camera shows.",
+        phone: { label: "(206) 535-8460", href: "tel:+12065358460" },
+      },
+    ],
+    faqs: [
+      {
+        q: "Is a sewer scope required when buying a Seattle home?",
+        a: "It is not part of a standard home inspection, but Seattle Public Utilities recommends inspecting the side sewer before purchasing a property.",
+      },
+      {
+        q: "Who pays for a damaged side sewer in Seattle?",
+        a: "SPU states that the property owner is responsible for the private side sewer up to its connection with the public main. Shared side sewers can involve shared responsibility.",
+      },
+      {
+        q: "Does every sewer defect need immediate replacement?",
+        a: "No. Some findings may call for cleaning, monitoring, lining, spot repair, or replacement. The right response depends on the defect's type, severity, and location.",
+      },
+    ],
+    faqTitle: "FAQs for Seattle real estate agents",
+  },
 ];
 
 export function getPostBySlug(slug: string) {
