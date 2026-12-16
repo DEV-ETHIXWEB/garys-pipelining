@@ -1653,6 +1653,201 @@ export const posts: Post[] = [
     ],
     faqTitle: "FAQs for Seattle real estate agents",
   },
+  {
+    slug: "shared-side-sewer-repair-cost-seattle",
+    title: "Shared Side Sewer Repair in Seattle: Who Pays What",
+    metaTitle: "Shared Side Sewer Repair Cost in Seattle: Who Pays",
+    metaDescription:
+      "What a shared side sewer repair costs in Seattle, how the bill gets split between neighbors, and what happens when one of them will not pay at all.",
+    excerpt:
+      "When the break sits past the point where your pipe joins the neighbor's, the repair is not only yours. Here is how the cost works and who pays.",
+    category: "Homeowner guide",
+    publishedAt: "2026-12-16",
+    cover: {
+      src: "/blog/shared-side-sewer-repair-cost-seattle/shared-side-sewer-who-pays.webp",
+      alt: "Cover graphic for a Seattle shared side sewer repair cost guide showing two private branches joining before the public main",
+    },
+    shareImage: "/blog/shared-side-sewer-repair-cost-seattle/shared-side-sewer-share.jpg",
+    takeaways: [
+      "Past the join point, every owner on a shared side sewer shares repair responsibility.",
+      "Seattle code makes each responsible party jointly and severally liable, so enforcement can land on one owner.",
+      "SPU puts no-dig repair at roughly $100 to $170 per foot, and repair always needs a permit.",
+    ],
+    keywords: [
+      "shared side sewer repair cost seattle",
+      "shared side sewer Seattle",
+      "side sewer Seattle",
+      "joint and several liability side sewer",
+      "side sewer permit Seattle",
+      "sewer camera inspection Seattle",
+      "side sewer card",
+    ],
+    relatedServices: ["sewer-inspection", "pipe-bursting", "sewer-replacement", "trenchless-sewer-repair"],
+    relatedLocations: ["seattle-wa", "tukwila-wa", "renton-wa", "bellevue-wa", "tacoma-wa", "federal-way-wa"],
+    body: [
+      {
+        type: "p",
+        text: "The camera goes forty feet down the line, stops, and shows a break. Then comes the sentence nobody is ready for. The break sits past the point where your pipe joins the neighbor's, so this is not only your repair.",
+      },
+      {
+        type: "p",
+        text: "That turns a plumbing problem into a money problem with more than one name on it. Shared side sewer repair cost in Seattle comes down to where the defect sits, how long the shared run is, and whether the owners on that line can agree on anything. The rules are clearer than most people expect, and they are not in your favor by default.",
+      },
+      { type: "h2", id: "what-a-shared-side-sewer-is", text: "What a shared side sewer actually is" },
+      {
+        type: "p",
+        text: "[Seattle Public Utilities](https://www.seattle.gov/utilities/your-services/sewer-and-drainage/side-sewers) puts it simply. Sharing a side sewer means the pipe leaving your property combines with a pipe from a neighboring property before it reaches the public main under the street.",
+      },
+      {
+        type: "p",
+        text: "From the point where those pipes meet, you and your neighbors share maintenance and repair responsibility for the rest of the run. Above that point, your own branch is yours alone. That join point decides everything else here.",
+      },
+      {
+        type: "figure",
+        src: "/blog/shared-side-sewer-repair-cost-seattle/branch-join-point-shared-run.webp",
+        alt: "Diagram of a shared side sewer in Seattle showing each owner's own branch, the join point, and the shared run to the public main",
+        caption: "The join point is what decides whether a defect is yours alone or everyone on the run.",
+      },
+      {
+        type: "p",
+        text: "If you are still working out who owns what, start with our post on [who owns the side sewer under your yard](/blog/side-sewer-seattle-who-owns-it).",
+      },
+      { type: "h2", id: "shared-is-not-split", text: "Shared does not mean split down the middle" },
+      {
+        type: "p",
+        text: "Sharing responsibility is not the same as sharing the bill in equal parts. The city does not referee the arithmetic.",
+      },
+      {
+        type: "p",
+        text: "[Seattle's side sewer code](https://seattle.gov/Documents/Departments/SDCI/Codes/SideSewerSeattleMunicipalCode.pdf) says each responsible party is jointly and severally liable for a violation of the chapter. It also says the Director may take enforcement action, in whole or in part, against any responsible party, and that applicable civil penalties may be imposed against each one.",
+      },
+      {
+        type: "p",
+        text: "In plain words, if a shared line is failing and nobody fixes it, the city can come after one owner for the whole thing, even though two other houses use the same pipe. Getting a share back from the others is private.",
+      },
+      {
+        type: "figure",
+        src: "/blog/shared-side-sewer-repair-cost-seattle/joint-and-several-liability.webp",
+        alt: "Three Seattle homes on one shared side sewer, with Seattle Municipal Code 21.16.354 on joint and several liability for the whole repair",
+        caption: "Liable for the whole repair is not the same as liable for a third of it.",
+      },
+      { type: "h2", id: "find-the-join-point", text: "Find the join point before anyone talks money" },
+      {
+        type: "p",
+        text: "You cannot see a join point from the surface, and guessing is expensive. A [camera inspection](/services/sewer-inspection) settles it. A self-leveling camera runs the full length of the line, and a sonde transmitter, which is a small signal emitter on the camera head, marks the depth and position of each defect to the foot.",
+      },
+      { type: "p", text: "That footage answers the questions the whole split depends on:" },
+      {
+        type: "p",
+        text: "**Where the defect sits.** Above the join it is your repair alone. Below it, it is shared.",
+      },
+      {
+        type: "p",
+        text: "**How long the shared run is.** The footage gives the distance from the join to the main, which is what a per-foot price multiplies.",
+      },
+      {
+        type: "p",
+        text: "**What the pipe is made of.** [Clay, cast iron and Orangeburg](/blog/clay-cast-iron-orangeburg-pipe-seattle) each fail in their own way, and each one changes the method.",
+      },
+      {
+        type: "p",
+        text: "**How deep the line sits.** Depth drives access, restoration and the size of the job.",
+      },
+      {
+        type: "p",
+        text: "Your property's [side sewer card](https://maps.seattle.gov/sidesewercardviewer/) from Seattle Public Utilities also shows the layout the city has on record.",
+      },
+      { type: "h2", id: "what-it-costs", text: "What a shared side sewer repair costs in Seattle" },
+      {
+        type: "p",
+        text: "Nobody can price a buried pipe over the phone, but the city publishes a useful anchor. Seattle Public Utilities puts a repair that does not require digging, meaning re-lining or pipe bursting, at [roughly $100 to $170 per foot](https://www.seattle.gov/documents/Departments/SPU/Services/DrainageSewer/SPU_Taking-Care-of-Your-Sewer-Pipe.pdf), depending on the circumstances.",
+      },
+      {
+        type: "p",
+        text: "On a shared line, the length that matters is the stretch from the join point to the main, because that is the part everyone is responsible for. A short shared run can be a modest job. A long one under a street is not.",
+      },
+      {
+        type: "p",
+        text: "Two other figures are worth knowing. Routine cleaning of a side sewer generally runs under $1,500 and needs no city permit. Repair is different. [Permits are always required](https://www.seattle.gov/utilities/your-services/sewer-and-drainage/side-sewers/repair-methods) for side sewer repair work, on private property and in the right of way, and the permit cost depends on the scope.",
+      },
+      {
+        type: "figure",
+        src: "/blog/shared-side-sewer-repair-cost-seattle/shared-side-sewer-costs-permits.webp",
+        alt: "Seattle Public Utilities figures for side sewer work, $100 to $170 per foot for no-dig repair, routine cleaning under $1,500, and a permit always required for repair",
+        caption: "The city publishes the per-foot range. The length of the shared run is what makes the bill big or small.",
+      },
+      {
+        type: "p",
+        text: "Treat that as a ballpark. The real number comes from a written estimate after someone has looked inside the pipe. The factors that move it are in our guide to [sewer line repair cost in Seattle](/blog/sewer-line-repair-cost-seattle).",
+      },
+      { type: "h2", id: "agree-first", text: "Agree on the scope and the contractor first" },
+      {
+        type: "p",
+        text: "SPU's advice for shared lines is practical. Come to an agreement with your neighbors on the scope of repairs required, and agree on which contractor will do the work. The city also recommends getting at least three written bids before any repair starts.",
+      },
+      { type: "p", text: "A few things make that easier:" },
+      {
+        type: "p",
+        text: "**One contractor, one permit.** Splitting a single run between two companies creates a seam nobody wants to stand behind.",
+      },
+      {
+        type: "p",
+        text: "**The same scope on every bid.** Three quotes only compare if all three price the same length and the same method.",
+      },
+      {
+        type: "p",
+        text: "**Share the footage.** Every owner should see the same video before being asked to pay for anything.",
+      },
+      {
+        type: "p",
+        text: "**Put the split in writing.** Agree the shares and the payment timing before the crew is booked, not after.",
+      },
+      { type: "h2", id: "neighbor-will-not-pay", text: "If a neighbor will not pay" },
+      { type: "p", text: "It happens, and it is the main reason shared repairs stall." },
+      {
+        type: "p",
+        text: "Waiting is not neutral. A failing shared line keeps failing, and the code lets the city act against any single owner, so delay shifts the risk onto whoever is easiest to reach.",
+      },
+      {
+        type: "p",
+        text: "Keep the paperwork. The camera footage, the bids, the permit and the invoice are what any later conversation about reimbursement rests on.",
+      },
+      {
+        type: "p",
+        text: "If the question is whether the defect is even on the private side, SPU's side sewer team will help establish responsibility at SideSewerRequests@seattle.gov. Recovering a neighbor's share is a question for a lawyer, not a plumber.",
+      },
+      { type: "h2", id: "one-number", text: "Get one number everyone on the line can see" },
+      {
+        type: "p",
+        text: "Gary's Pipelining and Drain Cleaning is based in Tukwila and works on side sewers across Seattle, Tacoma, Bellevue, Renton and Federal Way. Every job starts with a camera inspection and a written estimate, so every owner on a shared line sees the same footage and the same figure. If the answer is a [full sewer replacement](/services/sewer-replacement), we pull the permits and handle the restoration.",
+      },
+      {
+        type: "callout",
+        title: "One inspection, one estimate for the whole line.",
+        text: "Call (206) 535-8460 for a free estimate, or any time at all if a line is backing up now. You can also [request an estimate online](/contact).",
+        phone: { label: "(206) 535-8460", href: "tel:+12065358460" },
+      },
+    ],
+    faqs: [
+      {
+        q: "How do I know if my side sewer is shared?",
+        a: "A camera inspection shows the join point directly, and your property's side sewer card shows the layout the city has on record. If that is not clear, SPU's side sewer team can help.",
+      },
+      {
+        q: "Does the city split the cost between the neighbors?",
+        a: "No. The city's part is the code and the permit. Because each responsible party is jointly and severally liable, enforcement can land on one owner for the whole repair. Dividing the bill is left to the owners.",
+      },
+      {
+        q: "Do we need a permit to repair a shared side sewer?",
+        a: "Yes. Permits are always required for repair work on side sewers, both on private property and in the right of way. Root removal and unclogging do not need one.",
+      },
+      {
+        q: "Can a shared line be fixed without digging up both yards?",
+        a: "Often, yes. Lining rebuilds the pipe from the inside. Pipe bursting pulls a new line through using two access pits instead of a trench along the whole run. Which one fits depends on the pipe's condition, which is what the camera shows.",
+      },
+    ],
+    faqTitle: "Shared side sewer questions we get asked",
+  },
 ];
 
 export function getPostBySlug(slug: string) {
