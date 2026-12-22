@@ -1,4 +1,4 @@
-import nodemailer from "nodemailer";
+import nodemailer, { type Mail } from "nodemailer";
 
 // The only things a future project should ever need to change to reuse this
 // module: SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS (any standard SMTP relay,
@@ -37,11 +37,11 @@ export function isMailConfigured(): boolean {
   return readSmtpConfig() !== null;
 }
 
-let cachedTransporter: nodemailer.Transporter | null = null;
+let cachedTransporter: Mail | null = null;
 let cachedConfigKey = "";
 
 /** Throws if SMTP isn't configured yet; callers should check isMailConfigured() first when they want to fail soft. */
-export function getTransporter(): nodemailer.Transporter {
+export function getTransporter(): Mail {
   const config = readSmtpConfig();
   if (!config) {
     throw new Error("SMTP is not configured. Set SMTP_HOST, SMTP_PORT, SMTP_USER, and SMTP_PASS.");

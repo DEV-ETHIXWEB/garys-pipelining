@@ -196,24 +196,37 @@ const CONFIRMATION_COPY: Record<NormalizedLead["source"], { subject: string; hea
   chatbot: {
     subject: `Thanks for chatting with us, ${"{{name}}"}`,
     heading: "Great chatting with you.",
-    body: `Here's a copy of what you shared. A member of our team will follow up shortly. If this is urgent, call us any time, day or night.`,
+    body: `We've received the details you shared and a member of our team will follow up shortly. If this is urgent, call us any time, day or night.`,
   },
 };
 
+// The confirmation goes to whatever address was typed into the form, so it
+// carries only fixed copy, a plain first name and the visitor's own contact
+// details. Every other lead field is visitor-typed text and stays in the admin
+// email only; echoing it would let anyone send their own words to a stranger
+// from our domain.
+const FIRST_NAME_RE = /^[A-Za-z\u00C0-\u024F' -]{1,40}$/;
+const PHONE_RE = /^[\d\s().+-]{7,40}$/;
+
+function safeFirstName(name: string): string | null {
+  const first = name.trim().split(/\s+/)[0] ?? "";
+  return FIRST_NAME_RE.test(first) ? first : null;
+}
+
 export function renderCustomerConfirmationEmail(lead: NormalizedLead): RenderedEmail {
   const copy = CONFIRMATION_COPY[lead.source];
-  const firstName = lead.name.split(" ")[0] || lead.name;
-  const subject = copy.subject.replace("{{name}}", firstName);
+  const firstName = safeFirstName(lead.name);
+  const subject = firstName ? copy.subject.replace("{{name}}", firstName) : copy.subject.replace(", {{name}}", "");
+  const greeting = firstName ? `Hi ${firstName},` : "Hi,";
 
   const recapFields = [
-    lead.phone ? { label: "Phone", value: lead.phone } : null,
+    lead.phone && PHONE_RE.test(lead.phone) ? { label: "Phone", value: lead.phone } : null,
     lead.email ? { label: "Email", value: lead.email } : null,
-    ...lead.fields,
   ].filter((f): f is { label: string; value: string } => Boolean(f));
 
   const bodyHtml = `
     <h1 style="margin:0 0 12px; font-size:22px; color:#0f172a;">${escapeHtml(copy.heading)}</h1>
-    <p style="margin:0 0 20px; font-size:15px; line-height:1.6; color:#334155;">Hi ${escapeHtml(firstName)}, ${escapeHtml(copy.body)}</p>
+    <p style="margin:0 0 20px; font-size:15px; line-height:1.6; color:#334155;">${escapeHtml(greeting)} ${escapeHtml(copy.body)}</p>
     ${fieldsTable(recapFields)}
     <div style="margin-top:28px;">
       <a href="${escapeHtml(mailBrand.phoneHref)}" style="display:inline-block; padding:11px 21px; border-radius:999px; border:2px solid ${mailBrand.accentColor}; background-color:${mailBrand.primaryColor}; color:#ffffff; font-size:14px; font-weight:600; text-decoration:none;">Call ${escapeHtml(mailBrand.phone)}</a>
@@ -222,7 +235,7 @@ export function renderCustomerConfirmationEmail(lead: NormalizedLead): RenderedE
 
   const text = [
     copy.heading,
-    `Hi ${firstName}, ${copy.body}`,
+    `${greeting} ${copy.body}`,
     "",
     ...recapFields.map((f) => `${f.label}: ${f.value}`),
     "",
