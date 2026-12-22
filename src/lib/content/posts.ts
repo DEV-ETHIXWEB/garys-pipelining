@@ -1848,6 +1848,184 @@ export const posts: Post[] = [
     ],
     faqTitle: "Shared side sewer questions we get asked",
   },
+  {
+    slug: "hydro-jetting-vs-snaking-seattle",
+    title: "Hydro Jetting vs Snaking When Rain Backs Up Your Sewer",
+    metaTitle: "Hydro Jetting vs Snaking: Seattle Sewer Backups in Rain",
+    metaDescription:
+      "Snaking cleared the line, then heavy rain backed it up again. See how hydro jetting vs snaking compares in Seattle, and when neither one is the real fix.",
+    excerpt:
+      "When a cleared line keeps failing in heavy rain, the method matters. One opens a path through the clog, the other cleans the pipe wall.",
+    category: "Homeowner guide",
+    publishedAt: "2026-12-22",
+    cover: {
+      src: "/blog/hydro-jetting-vs-snaking-seattle/hydro-jetting-vs-snaking-cover.webp",
+      alt: "Cover graphic for a Seattle guide to hydro jetting vs snaking, showing a cable opening a path and a jet cleaning the pipe wall",
+    },
+    shareImage: "/blog/hydro-jetting-vs-snaking-seattle/hydro-jetting-vs-snaking-share.jpg",
+    takeaways: [
+      "King County estimates groundwater and stormwater make up 75% of peak winter sewer flow.",
+      "Snaking opens a path through the clog. Hydro jetting cleans grease, scale and roots off the pipe wall.",
+      "A camera inspection comes first, because high-pressure cleaning can damage a pipe that is already failing.",
+    ],
+    keywords: [
+      "hydro jetting vs snaking",
+      "hydro jetting costs in Seattle",
+      "sewer camera inspection",
+      "side sewer cleaning",
+      "rooter machine",
+      "sewer backups when it rains",
+      "tree roots",
+    ],
+    relatedServices: ["hydro-jetting", "rooter-service", "sewer-inspection", "trenchless-sewer-repair"],
+    relatedLocations: ["seattle-wa", "tukwila-wa", "renton-wa", "bellevue-wa", "tacoma-wa", "federal-way-wa"],
+    body: [
+      {
+        type: "p",
+        text: "It rains hard for 2 days and the basement floor drain comes up again. Last time, someone ran a cable through the line, the water dropped and the job looked finished. It held until the next big storm.",
+      },
+      {
+        type: "p",
+        text: "When a cleared line keeps failing in heavy rain, the choice of hydro jetting vs snaking matters, because the 2 methods leave the pipe in very different shape. One opens a path through the clog. The other cleans the pipe wall. And sometimes the camera shows that neither one is the real fix.",
+      },
+      { type: "h2", id: "why-it-backs-up-again", text: "Why a cleared line backs up again when it rains" },
+      {
+        type: "p",
+        text: "In dry weather, your sewer line only has to carry what the house sends down it. In a wet Seattle winter it can be carrying a lot more.",
+      },
+      {
+        type: "p",
+        text: "[King County](https://kingcounty.gov/en/dept/dnrp/waste-services/wastewater-treatment/programs/infiltration-inflow) tracks 2 kinds of extra water in the sewers. One is groundwater that leaks in through cracks, holes and failed joints. The other is stormwater that gets in from sources like roof drains. The county estimates that together they make up 75% of peak flows in its sewer system during the winter months. It puts most of that down to aging infrastructure, and it points to side sewers on private property in particular.",
+      },
+      {
+        type: "p",
+        text: "Now picture an older pipe with grease, scale or roots still stuck to the wall. In a dry week, the narrow opening is enough. In a storm, groundwater can take up part of that same opening, and what your house sends down has less room to leave.",
+      },
+      {
+        type: "figure",
+        src: "/blog/hydro-jetting-vs-snaking-seattle/storm-adds-water-same-pipe.webp",
+        alt: "The same narrowed sewer pipe in a dry week and in heavy rain, when groundwater leaks in at a loose joint and fills the opening",
+        caption: "The pipe has not changed between the 2 drawings. Only the amount of water in it has.",
+      },
+      {
+        type: "p",
+        text: "Our guide to [sewer backups when it rains in Seattle](/blog/sewer-backup-when-it-rains-seattle) covers the causes and who to call. This post is about the cleaning itself.",
+      },
+      { type: "h2", id: "what-each-one-does", text: "Hydro jetting vs snaking: what each one does to the pipe" },
+      { type: "p", text: "Both can clear a blocked sewer. The difference is what they leave behind." },
+      {
+        type: "p",
+        text: "**Snaking, also called cabling.** A [rooter machine](/services/rooter-service) feeds a motorized cable with a rotating cutting head down the pipe. It is often the fastest way to get a backed-up line flowing. It can also leave grease and scale on the pipe wall.",
+      },
+      {
+        type: "p",
+        text: "**Hydro jetting.** A hose with a special nozzle sends pressurized water forward and backward through the line. [Hydro jetting](/services/hydro-jetting) scours grease, scale, sludge and roots off the wall, at up to several thousand PSI, or pounds per square inch.",
+      },
+      {
+        type: "p",
+        text: "An older [EPA fact sheet on sewer cleaning](https://mwrd.org/media/3694) draws a similar line. It says jetting directs water at high speed against the pipe walls. Rodding, a close relative of snaking, breaks up grease and cuts roots but does not effectively remove sand or grit. The sheet is from 1999 and covers public sewers, so treat it as background.",
+      },
+      {
+        type: "p",
+        text: "For a line that only fails in heavy rain, that difference counts. The more of the pipe's width you get back, the more room there is when groundwater joins the flow.",
+      },
+      {
+        type: "figure",
+        src: "/blog/hydro-jetting-vs-snaking-seattle/snaking-vs-jetting-pipe-wall.webp",
+        alt: "Hydro jetting vs snaking compared inside a sewer pipe: before cleaning, after snaking and after hydro jetting",
+        caption: "Snaking gets the water moving. Jetting gives the pipe its width back.",
+      },
+      { type: "h2", id: "when-snaking-is-right", text: "When snaking is still the right call" },
+      { type: "p", text: "Snaking is not the lesser option. It makes sense when:" },
+      {
+        type: "p",
+        text: "**The line is backed up right now.** Getting the water moving comes first. The wall can be cleaned after that.",
+      },
+      {
+        type: "p",
+        text: "**It is one localized clog.** Cabling is quick, and it works well on a single blockage.",
+      },
+      {
+        type: "p",
+        text: "**The camera cannot get through.** A fully blocked pipe may need to be opened before anyone can see what is behind the blockage.",
+      },
+      {
+        type: "p",
+        text: "One safety step is easy to miss. [Seattle Public Utilities (SPU)](https://www.seattle.gov/utilities/your-services/sewer-and-drainage/side-sewers/backups) says to call Puget Sound Energy at 1 (888) 225-5773 before anyone tries to clear a blocked side sewer, so a gas line is not damaged.",
+      },
+      { type: "h2", id: "camera-before-the-jet", text: "Why the camera goes down before the jet" },
+      {
+        type: "p",
+        text: "Jetting is strong enough to do harm in the wrong pipe. SPU's own [side sewer page](https://www.seattle.gov/utilities/your-services/sewer-and-drainage/side-sewers/repair-methods) warns that high-pressure cleaning tools can damage pipes further. Older Seattle homes often sit on [clay, cast iron or Orangeburg pipe](/blog/clay-cast-iron-orangeburg-pipe-seattle), and nobody can judge its condition from the lawn.",
+      },
+      {
+        type: "p",
+        text: "So we run a [camera inspection](/services/sewer-inspection) first to confirm the pipe can handle it. The pressure and nozzle are then matched to the pipe's age, material and condition. If the pipe is too far gone to jet, you hear that before any water goes in. Our post on [what a sewer camera inspection shows](/blog/sewer-camera-inspection-seattle) walks through the footage.",
+      },
+      { type: "h2", id: "what-jetting-will-not-fix", text: "What jetting will not fix" },
+      {
+        type: "p",
+        text: "A clean pipe is not always a sound pipe. Jetting will not solve these 3 problems:",
+      },
+      {
+        type: "p",
+        text: "**Cracks and open joints.** Jetting clears the roots but does not close the gap they came through. Groundwater can still get in, and the [roots can grow back](/blog/tree-roots-sewer-line-seattle). [Lining the pipe from the inside](/services/trenchless-sewer-repair) removes the joints.",
+      },
+      {
+        type: "p",
+        text: "**A collapsed or badly sagging section.** Water cannot push a pipe back into shape. That stretch may need [pipe bursting](/services/pipe-bursting), which pulls a new pipe through the old one.",
+      },
+      {
+        type: "p",
+        text: "**A full public main.** About one third of Seattle has a [combined sewer system](https://www.seattle.gov/utilities/your-services/sewer-and-drainage/for-our-waters/reducing-combined-sewer-overflows), where stormwater and sewage share the same pipes. SPU says [heavy rain can overwhelm the sewers](https://www.seattle.gov/utilities/your-services/emergencies/weather) in some areas and cause backups. Cleaning your own pipe does not change that. If your contractor suspects the main, call SPU at (206) 386-1800.",
+      },
+      {
+        type: "figure",
+        src: "/blog/hydro-jetting-vs-snaking-seattle/what-jetting-will-not-fix.webp",
+        alt: "What can fit each sewer problem: snaking, hydro jetting, lining or pipe bursting, plus 2 limits on any sewer cleaning in Seattle",
+        caption: "Match the fix to what is wrong with the pipe, not to the storm.",
+      },
+      { type: "h2", id: "hydro-jetting-cost", text: "What hydro jetting costs in Seattle" },
+      {
+        type: "p",
+        text: "[Angi's Seattle data](https://www.angi.com/articles/hydro-jetting-cost/wa/seattle) puts the average hydro jetting job at $528, with most homeowners paying $389 to $667. Heavy clogs and tree roots run about $700 to $800. Treat those numbers as a ballpark and not a quote.",
+      },
+      {
+        type: "p",
+        text: "SPU's [sewer pipe care guide](https://www.seattle.gov/documents/Departments/SPU/Services/DrainageSewer/SPU_Taking-Care-of-Your-Sewer-Pipe.pdf) says routine side sewer cleaning is generally under $1,500, depending on length, access and debris. Our estimates are free, and the [current coupons](/coupons) change every month, so look before you book. If the camera finds damage instead, see what moves [sewer line repair cost in Seattle](/blog/sewer-line-repair-cost-seattle).",
+      },
+      { type: "h2", id: "before-the-next-storm", text: "Find out what your line needs before the next storm" },
+      {
+        type: "p",
+        text: "Gary's Pipelining and Drain Cleaning is based in Tukwila and works on sewer lines across Seattle, Tacoma, Bellevue, Renton and Federal Way. If yours keeps backing up in the rain, start with a sewer [camera inspection](/services/sewer-inspection). You see the footage, and you know whether the line needs a cable, [hydro jetting](/services/hydro-jetting) or a repair before you decide.",
+      },
+      {
+        type: "callout",
+        title: "See inside the line before anyone picks a method.",
+        text: "Call (206) 535-8460 for a free estimate, or any time if a line is backing up now. You can also [request an estimate online](/contact).",
+        phone: { label: "(206) 535-8460", href: "tel:+12065358460" },
+      },
+    ],
+    faqs: [
+      {
+        q: "Is hydro jetting safe for old clay or cast iron pipe?",
+        a: "It can be, once a camera has confirmed the pipe can take it and the pressure is set to match. Badly deteriorated pipe may need lining or replacement instead.",
+      },
+      {
+        q: "Does hydro jetting get rid of tree roots?",
+        a: "It clears the roots inside the pipe. It does not seal the crack or joint they came through, so they can come back unless that gap is closed.",
+      },
+      {
+        q: "How often should an older sewer line be jetted?",
+        a: "It depends on root activity and the age of the pipe. Many older homes benefit from maintenance jetting every 1 to 2 years. SPU also recommends a video inspection at least every 8 to 10 years, or at least every 2 to 3 years if large trees or shrubs grow near the pipe.",
+      },
+      {
+        q: "Do I need a permit to have my side sewer cleaned in Seattle?",
+        a: "No. SPU says permits are not required for root removal or unclogging. Repair work on a side sewer does need one.",
+      },
+    ],
+    faqTitle: "Common questions about hydro jetting and snaking",
+  },
 ];
 
 export function getPostBySlug(slug: string) {
