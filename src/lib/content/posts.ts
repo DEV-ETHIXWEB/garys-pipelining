@@ -2026,6 +2026,210 @@ export const posts: Post[] = [
     ],
     faqTitle: "Common questions about hydro jetting and snaking",
   },
+  {
+    slug: "sump-pump-maintenance-seattle",
+    title: "Sump Pump Maintenance in Seattle: Checks Worth Doing",
+    metaTitle: "Sump Pump Maintenance in Seattle: Checks Worth Doing",
+    metaDescription:
+      "Sump pump maintenance is best done before a storm, not during one. Use these simple checks on the float, pit and discharge line in your Seattle house.",
+    excerpt:
+      "The middle of a storm is a poor time to find out your sump pump does not work. Here is what to check, what each result means and when to call someone.",
+    category: "Homeowner guide",
+    publishedAt: "2026-12-29",
+    cover: {
+      src: "/blog/sump-pump-maintenance-seattle/sump-pump-maintenance-seattle-cover.webp",
+      alt: "Cover graphic for a Seattle sump pump maintenance guide, showing a house in the rain with a pump, float and discharge line below the basement floor",
+    },
+    shareImage: "/blog/sump-pump-maintenance-seattle/sump-pump-maintenance-seattle-share.jpg",
+    takeaways: [
+      "About 75% of Sea-Tac's yearly precipitation falls from October through March, so the pump is needed most in winter.",
+      "Turn off the breaker and unplug the pump first. Zoeller says to wait 2.5 hours before servicing a submersible pump.",
+      "Pour water into the pit and make the pump turn on and off at least twice. Zoeller says to inspect and test it at least every 3 months.",
+    ],
+    keywords: [
+      "sump pump maintenance seattle",
+      "sump pump test",
+      "float switch",
+      "sump pit",
+      "discharge line",
+      "check valve",
+      "battery backup",
+    ],
+    relatedServices: ["sump-pump-installation", "sewer-inspection", "drain-cleaning", "water-main-repair"],
+    relatedLocations: ["seattle-wa", "tukwila-wa", "renton-wa", "bellevue-wa", "tacoma-wa", "federal-way-wa"],
+    body: [
+      {
+        type: "p",
+        text: "It has rained since yesterday. You walk past the sump pit in the basement, see the lid, and realize you cannot remember the last time you heard the pump run.",
+      },
+      {
+        type: "p",
+        text: "The middle of a storm is a poor time to find out it does not work. Sump pump maintenance in Seattle is mostly a matter of looking, clearing out dirt and pouring in some water. Here is what to check, what each result means and when to stop and call someone.",
+      },
+      { type: "h2", id: "why-wet-months-are-hard", text: "Why Seattle's wet months are hard on a sump pump" },
+      {
+        type: "p",
+        text: "[NOAA's averages for Sea-Tac Airport](https://www.ncei.noaa.gov/access/us-climate-normals/#dataset=normals-monthly&timeframe=30&location=WA&station=USW00024233) cover 1991 to 2020. About 75% of the year's precipitation falls from October through March. November averages 6.31 inches and July only 0.60. So a pump can sit quiet all summer, then be needed again and again.",
+      },
+      {
+        type: "p",
+        text: "Groundwater collects in the sump pit, a basin set into the low point of a basement or crawl space. The rising water lifts the float switch, which turns the pump on. The pump pushes the water up the discharge line and out of the house. When the level drops, the float turns it off.",
+      },
+      {
+        type: "p",
+        text: "A failed or undersized [sump pump](/services/sump-pump-installation) is one of the more common causes of a flooded basement in a heavy storm.",
+      },
+      {
+        type: "figure",
+        src: "/blog/sump-pump-maintenance-seattle/sump-pump-parts-to-check.webp",
+        alt: "Cutaway of a basement sump pump with 5 things to check: power, pit and inlet, float, check valve and discharge line",
+        caption: "The 5 checks follow the pump from its power supply to the end of the pipe outside.",
+      },
+      { type: "h2", id: "five-checks-in-order", text: "Sump pump maintenance: 5 checks to do in order" },
+      {
+        type: "p",
+        text: "Safety comes first. Pump maker Zoeller's [July 2026 manual](https://zoellerpumps.com/wp-content/uploads/sites/3/2026/07/fm2676-3-Year-Warranty-Installation-Instructions.pdf) says to shut off the breaker and unplug the pump before servicing it. For a submersible pump, which sits down in the pit, it says to wait 2.5 hours after that because the oil inside gets hot and pressurized. Do not stand in water while you work. If the basement has already flooded, [Seattle's flood safety page](https://www.seattle.gov/flood-safety) says to stay out until the flooding has gone down.",
+      },
+      {
+        type: "p",
+        text: "**1. The plug.** The pump should be plugged straight into the outlet, never into an extension cord. If the outlet has test and reset buttons, make sure it has not tripped. Then turn off the breaker and unplug the pump for the next 3 checks.",
+      },
+      {
+        type: "p",
+        text: "**2. The pit and the inlet.** Lift the lid and use a flashlight. The [City of Ann Arbor's sump pump checklist](https://www.a2gov.org/media/oebhtqz3/sumppumpmaintenancechecklist.pdf) says a little sand at the bottom is normal, but too much causes problems. Clear out mud, rocks and anything loose. Make sure the inlet, where water enters the pump, is not plugged.",
+      },
+      {
+        type: "p",
+        text: "**3. The float.** It should move freely without touching the pit wall, the pipe or anything else.",
+      },
+      {
+        type: "p",
+        text: "**4. The check valve and vent hole.** The check valve is a one-way valve on the discharge pipe. It stops pumped water from falling back into the pit. Below it there should be a small vent hole that lets trapped air out. Clear the hole if it is blocked.",
+      },
+      {
+        type: "p",
+        text: "**5. The discharge line.** Follow it to the end outside. Look for leaks, damage or a blockage.",
+      },
+      { type: "h2", id: "bucket-test", text: "How to run a sump pump test with a bucket" },
+      {
+        type: "p",
+        text: "Plug the pump back in, turn the breaker on and pour water into the pit. [North Dakota State University Extension](https://www.ag.ndsu.edu/news/newsreleases/2016/march-14-2016/check-your-sump-pump-now) says to pour slowly, at about the speed water would normally come in. Make the pump turn on and off at least twice. Ann Arbor's checklist says 3 to 4 gallons is usually enough to start it.",
+      },
+      {
+        type: "p",
+        text: "Watch the float, and listen. A small stream of water from the vent hole while the pump runs is normal. A pump that sounds like it is moving gravel, or a float that is slow to respond, may mean you need a new pump.",
+      },
+      {
+        type: "p",
+        text: "If something is off, Zoeller's service checklist gives you a place to start:",
+      },
+      {
+        type: "p",
+        text: "**It will not start.** Check the power, then see if the float is being held down.",
+      },
+      {
+        type: "p",
+        text: "**It starts and stops too often.** The check valve may be stuck, or the pit may be too small.",
+      },
+      {
+        type: "p",
+        text: "**It will not shut off.** Look for debris under the float, or a float caught on the side of the pit.",
+      },
+      {
+        type: "p",
+        text: "**It runs but moves little water.** Check for a blocked strainer, discharge pipe or vent hole.",
+      },
+      {
+        type: "figure",
+        src: "/blog/sump-pump-maintenance-seattle/sump-pump-test-results.webp",
+        alt: "What a sump pump test tells you: 4 problems matched to where to look first, plus 2 signs to take seriously",
+        caption: "Start with the simple causes: power, dirt and a float that cannot move.",
+      },
+      {
+        type: "p",
+        text: "One more sign only shows up in a storm. If the pump runs almost constantly in heavy rain, or the basement still gets damp, it may be too small for the groundwater around your home.",
+      },
+      { type: "h2", id: "where-the-water-goes", text: "Check where the water goes outside" },
+      {
+        type: "p",
+        text: "During the test, have someone watch the end of the discharge line. Water should come out freely and run away from the house.",
+      },
+      {
+        type: "p",
+        text: "Seattle Public Utilities' [wet weather tips](https://www.seattle.gov/utilities/your-services/sewer-and-drainage/drainage-issues/wet-weather-preparation) say to send downspout water at least 5 feet from the foundation and off the neighbors' property. That distance is written for downspouts, not pumps, so treat it as a starting point. The same page says never to discharge water over the edge of a steep hill.",
+      },
+      {
+        type: "p",
+        text: "Some discharge lines run into an underground pipe instead. In Seattle, connecting to a public sewer or storm drain needs a [side sewer permit](https://www.seattle.gov/utilities/construction-resources/sewer-and-drainage/side-sewer-permits). That does not mean every hookup is allowed, so ask about your line at SideSewerInfo@seattle.gov. Outside Seattle, ask your own city.",
+      },
+      { type: "h2", id: "how-often", text: "How often to do sump pump maintenance in Seattle" },
+      {
+        type: "p",
+        text: "Zoeller says to inspect and test the system at least every 3 months. Your own pump's manual comes first. If you have lost it, this schedule keeps to the 3-month rule and fits the local rain:",
+      },
+      {
+        type: "p",
+        text: "**September: full check.** Do all 5 checks and the test pour before the rain sets in.",
+      },
+      {
+        type: "p",
+        text: "**December: test pour.** Check the plug, the outlet and the end of the pipe outside as well.",
+      },
+      {
+        type: "p",
+        text: "**March: test pour.** Listen for any sound that was not there in winter.",
+      },
+      {
+        type: "p",
+        text: "**June: clean and test.** Clear out any mud and grit left in the pit.",
+      },
+      {
+        type: "figure",
+        src: "/blog/sump-pump-maintenance-seattle/sump-pump-maintenance-schedule-seattle.webp",
+        alt: "Seattle sump pump maintenance schedule for September, December, March and June, with average Sea-Tac precipitation for each month",
+        caption: "The months are our suggestion. The 3-month gap comes from the pump maker.",
+      },
+      {
+        type: "p",
+        text: "If it is already winter and you have never tested the pump, do the full check now.",
+      },
+      { type: "h2", id: "water-from-somewhere-else", text: "Signs the water is coming from somewhere else" },
+      {
+        type: "p",
+        text: "A sump pump only handles the groundwater that reaches its pit. If water is coming up through a floor drain, or your toilets gurgle and showers drain slowly, look at the sewer line. These are among the [8 signs of a failing sewer line](/blog/signs-failing-sewer-line-seattle). Our guide to [sewer backups when it rains in Seattle](/blog/sewer-backup-when-it-rains-seattle) covers the causes, and a [camera inspection](/services/sewer-inspection) shows what is wrong inside the pipe.",
+      },
+      {
+        type: "p",
+        text: "If the ground between the water meter and the house stays wet, you may have a leak instead. Start with our post on [water service line repair](/blog/water-service-line-repair-seattle).",
+      },
+      { type: "h2", id: "before-the-next-heavy-rain", text: "Get your pump looked at before the next heavy rain" },
+      {
+        type: "p",
+        text: "Gary's Pipelining and Drain Cleaning is based in Tukwila and works across Seattle, Tacoma, Bellevue, Renton and Federal Way. We service and replace [sump pumps](/services/sump-pump-installation) that have failed or cannot keep up. If your test turned up something you cannot clear yourself, [ask for a free estimate](/contact) and tell us what the pump did. Check the [current coupons](/coupons) before you book.",
+      },
+      {
+        type: "callout",
+        title: "Water coming in now?",
+        text: "Call (206) 535-8460, any time of day or night if water is coming in now.",
+        phone: { label: "(206) 535-8460", href: "tel:+12065358460" },
+      },
+    ],
+    faqs: [
+      {
+        q: "Why does my sump pump keep turning on and off?",
+        a: "The check valve may be stuck or missing. Water falls back into the pit after each run and starts the pump again. That extra switching shortens the pump's life.",
+      },
+      {
+        q: "Can I pour cleaning chemicals into the sump pit?",
+        a: "No. Zoeller warns that harmful chemicals, such as solvents and degreasers, can break down the seals and other parts and make the pump fail early.",
+      },
+      {
+        q: "Will my sump pump work in a power outage?",
+        a: "Not without a backup. A battery backup keeps it running when the power goes out, and we can install one.",
+      },
+    ],
+    faqTitle: "Common questions about sump pumps",
+  },
 ];
 
 export function getPostBySlug(slug: string) {
