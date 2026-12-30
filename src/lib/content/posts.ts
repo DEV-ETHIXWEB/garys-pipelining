@@ -2230,6 +2230,242 @@ export const posts: Post[] = [
     ],
     faqTitle: "Common questions about sump pumps",
   },
+  {
+    slug: "water-main-vs-sewer-line-problem",
+    title: "Water Main vs Sewer Line Problem: How to Tell",
+    metaTitle: "Water Main vs Sewer Line Problem: How to Tell",
+    metaDescription:
+      "Water main vs sewer line problem? Check your faucets, your drains and your water meter. Here is how to tell which pipe is failing and who has to fix it.",
+    excerpt:
+      "A soggy patch in the yard could be rain, or one of the 2 pipes under it. Your faucets, your drains and your water meter can tell you which one.",
+    category: "Homeowner guide",
+    publishedAt: "2026-12-30",
+    cover: {
+      src: "/blog/water-main-vs-sewer-line-problem/water-main-vs-sewer-line-problem-cover.webp",
+      alt: "Cover graphic for a Seattle guide to a water main vs sewer line problem, showing a house with a water line on one side and a sewer line on the other",
+    },
+    shareImage: "/blog/water-main-vs-sewer-line-problem/water-main-vs-sewer-line-problem-share.jpg",
+    takeaways: [
+      "A failing water line tends to show up at your faucets and on your bill. A failing sewer line tends to show up at your drains.",
+      "Seattle Public Utilities' 30-minute meter test can show an underground leak between the meter and the building's shut-off valve.",
+      "In Seattle you look after the water line from the city union to the building, and you own your side sewer all the way to the public main.",
+    ],
+    keywords: [
+      "water main vs sewer line problem",
+      "water service line",
+      "side sewer",
+      "water meter",
+      "slow drains",
+      "sewer camera inspection",
+      "water main repair",
+    ],
+    relatedServices: ["water-main-repair", "sewer-inspection", "trenchless-sewer-repair", "pipe-bursting"],
+    relatedLocations: ["seattle-wa", "tukwila-wa", "renton-wa", "bellevue-wa", "tacoma-wa", "federal-way-wa"],
+    body: [
+      {
+        type: "p",
+        text: "There is a soggy patch in the front yard that was not there last week. It could be rain. It could also be one of the 2 pipes buried under it.",
+      },
+      {
+        type: "p",
+        text: "To sort out a water main vs sewer line problem, start with 3 things you can check yourself: your faucets, your drains and your water meter. Here is what each one tells you, who owns which pipe and who to call.",
+      },
+      { type: "h2", id: "two-pipes-two-jobs", text: "Water main vs sewer line: 2 pipes, 2 different jobs" },
+      {
+        type: "p",
+        text: "One pipe brings clean water in. The other takes used water out.",
+      },
+      {
+        type: "p",
+        text: "**The water line.** This is the small buried pipe that brings water from the main in the street to your house. Its proper name is the [water service line](https://www.mytpu.org/payment-billing/payment-assistance/water-grants-and-loans/), though our page calls it [water main repair](/services/water-main-repair).",
+      },
+      {
+        type: "p",
+        text: "**The sewer line.** This carries wastewater from your sinks, showers and toilets to the public sewer. Seattle calls it a side sewer.",
+      },
+      {
+        type: "p",
+        text: "[Angi's guide to home plumbing](https://www.angi.com/articles/how-does-my-home-plumbing-system-work.htm) explains that the supply side runs on pressure and the drain side runs on gravity. So a failing water line tends to show up at your faucets and on your bill. A failing sewer line tends to show up at your drains.",
+      },
+      {
+        type: "figure",
+        src: "/blog/water-main-vs-sewer-line-problem/water-line-and-sewer-line-under-yard.webp",
+        alt: "Cutaway of a Seattle yard showing the water line running through the meter to the house and the side sewer sloping down to the public sewer main",
+        caption: "Both pipes cross the same yard, but only the water line passes through the meter.",
+      },
+      { type: "h2", id: "signs-water-line", text: "Signs the water line is the problem" },
+      {
+        type: "p",
+        text: "**Low pressure around the house.** Look for a drop throughout the home, not at just 1 faucet.",
+      },
+      {
+        type: "p",
+        text: "**A higher bill with no change in use.** Water that leaks out past the meter still gets counted.",
+      },
+      {
+        type: "p",
+        text: "**Wet or very green ground.** The [City of Grand Rapids leak guide](https://www.grandrapidsmi.gov/departments/water-system/water-leak-detection-guide/) lists both as signs of an underground service line leak.",
+      },
+      {
+        type: "p",
+        text: "**Rusty water, dirt or air at the tap.** These are on the same list, but discolored water can also come from the city's side.",
+      },
+      { type: "h2", id: "signs-sewer-line", text: "Signs the sewer line is the problem" },
+      {
+        type: "p",
+        text: "**More than 1 slow drain.** One slow sink is usually a local clog. Slow drains in several parts of the house [suggest the main sewer line](https://www.angi.com/articles/warning-signs-main-sewer-line-clog.htm).",
+      },
+      {
+        type: "p",
+        text: "**Gurgling toilets or drains.** That can mean trapped air or a restricted flow.",
+      },
+      {
+        type: "p",
+        text: "**Water where you did not use any.** If you flush a toilet and water rises in a basement drain, look to the main sewer line.",
+      },
+      {
+        type: "p",
+        text: "**A sewage smell, indoors or outside.** A dry drain trap or a vent problem can smell too, so do not rely on smell alone.",
+      },
+      {
+        type: "p",
+        text: "**Wet or very green ground.** A leaking sewer line can do this too.",
+      },
+      {
+        type: "p",
+        text: "Our post on the [8 signs of a failing sewer line](/blog/signs-failing-sewer-line-seattle) covers these in more detail.",
+      },
+      {
+        type: "figure",
+        src: "/blog/water-main-vs-sewer-line-problem/water-line-vs-sewer-line-signs.webp",
+        alt: "Signs of a water line problem next to signs of a sewer line problem, plus wet ground, which can come from either pipe",
+        caption: "Wet ground is on both lists, so it cannot settle the question by itself.",
+      },
+      { type: "h2", id: "water-meter-test", text: "Wet yard? Let the water meter decide" },
+      {
+        type: "p",
+        text: "Either pipe can cause a wet patch. So can rain, poor drainage or an irrigation problem. The meter helps because it only counts water coming in.",
+      },
+      {
+        type: "p",
+        text: "This is [Seattle Public Utilities' own leak check](https://seattle.gov/utilities/your-services/water/metering/detect-leaks):",
+      },
+      {
+        type: "p",
+        text: "**1. Turn everything off.** That means every faucet and every appliance that uses water.",
+      },
+      {
+        type: "p",
+        text: "**2. Read the meter.** It is usually in the parking strip or sidewalk at the front or side of the house. Write down the reading on the 1 cubic foot dial.",
+      },
+      {
+        type: "p",
+        text: "**3. Wait 30 minutes and read it again.** The 2 readings should be the same.",
+      },
+      {
+        type: "p",
+        text: "**4. If the dial moved, close the building's shut-off valve.** Then watch the dial again.",
+      },
+      {
+        type: "p",
+        text: "Now read the result:",
+      },
+      {
+        type: "p",
+        text: "**The dial stops with the valve closed.** The leak is inside the building. Check for running toilets and faucets first.",
+      },
+      {
+        type: "p",
+        text: "**The dial keeps moving with the valve closed.** The leak is underground, between the meter and the valve. That is your water line.",
+      },
+      {
+        type: "p",
+        text: "**The dial never moved.** The test found no leak on your side of the meter. If your drains are slow as well, look at the sewer line next.",
+      },
+      {
+        type: "p",
+        text: "This test cannot clear the sewer line, because used water never goes back through the meter. For a longer check, the [EPA's version](https://www.epa.gov/watersense/fix-leak-week) waits 2 hours.",
+      },
+      {
+        type: "figure",
+        src: "/blog/water-main-vs-sewer-line-problem/water-meter-test-water-line-leak.webp",
+        alt: "Water meter test in 4 steps, with what it means if the dial stops, keeps moving or never moves",
+        caption: "Seattle Public Utilities' 30-minute check, and what each result points to.",
+      },
+      { type: "h2", id: "who-is-responsible", text: "Who is responsible for which pipe" },
+      {
+        type: "p",
+        text: "In Seattle, you look after the [private water line](https://seattle.gov/utilities/construction-resources/water) from the city union to the building. The union is the fitting after the meter where the city's side ends. The sewer goes further. You own your [side sewer](https://www.seattle.gov/utilities/your-services/sewer-and-drainage/side-sewers) all the way to the public main, which usually runs under the street.",
+      },
+      {
+        type: "p",
+        text: "Nearby cities have their own rules:",
+      },
+      {
+        type: "p",
+        text: "**Tacoma.** You own the [water line from the meter to the house](https://www.mytpu.org/payment-billing/payment-assistance/water-grants-and-loans/), and the [side sewer](https://tacoma.gov/government/departments/environmental-services/wastewater/wastewater-resources/) is yours to maintain and repair.",
+      },
+      {
+        type: "p",
+        text: "**Renton.** The [side sewer](https://www.rentonwa.gov/City-Services/Utilities/Utility-Systems/Wastewater-Utility-Engineering) is yours from the house to the City main. For the water line, ask whoever sends your water bill where your part starts.",
+      },
+      {
+        type: "p",
+        text: "**Bellevue.** The water line is yours [from the meter to your home](https://bellevuewa.gov/city-government/departments/utilities/manage-your-utility-services/water/water_resiliency/water-leaks). The City maintains [sewer service connections](https://bellevuewa.gov/city-government/departments/utilities/manage-your-utility-services/wastewater) within its right of way and easements.",
+      },
+      {
+        type: "p",
+        text: "Anywhere else, ask your own utility. If your sewer joins a neighbor's, read [who owns a side sewer in Seattle](/blog/side-sewer-seattle-who-owns-it) before you agree to a repair.",
+      },
+      { type: "h2", id: "what-to-do-next", text: "What to do once you know" },
+      {
+        type: "p",
+        text: "**It looks like the water line.** In Seattle, do not cover an underground repair until the city has [inspected the pipe](https://www.seattle.gov/utilities/construction-resources/water/water-line-inspections). You may also get a [bill adjustment for the leak](https://seattle.gov/utilities/your-services/accounts-and-payments/bills-and-payments/my-bill-seems-too-high/leak-adjustments) if the repair is finished within 60 days of the first high bill. See our guide to [water service line repair](/blog/water-service-line-repair-seattle).",
+      },
+      {
+        type: "p",
+        text: "**It looks like the sewer line.** If it is backing up, stop using water and keep people away from the sewage. Turn off the power too, if you can reach the panel without stepping in water. A [sewer camera inspection](/services/sewer-inspection) shows [what is wrong inside the pipe](/blog/sewer-camera-inspection-seattle). Before anyone clears a blocked side sewer, Seattle says to [call Puget Sound Energy](https://www.seattle.gov/utilities/your-services/sewer-and-drainage/side-sewers/backups) at 1 (888) 225-5773, so a gas line is not damaged.",
+      },
+      {
+        type: "p",
+        text: "**It looks like the city's side.** For a water, sewer or drainage emergency in Seattle, call the city's [24-hour line](https://seattle.gov/utilities/about/contacts) at (206) 386-1800.",
+      },
+      {
+        type: "p",
+        text: "If the repair means digging, [Washington law](https://www.utc.wa.gov/public-safety/pipeline-safety/call-you-dig/dig-law) requires notice through 811 at least 2 full business days before. Digging cannot start until every utility with lines there has responded.",
+      },
+      { type: "h2", id: "call-us-anyway", text: "Not sure which pipe it is? Call us anyway" },
+      {
+        type: "p",
+        text: "Gary's Pipelining and Drain Cleaning is based in Tukwila and works across Seattle, Tacoma, Bellevue, Renton and Federal Way. We work on both pipes, so you do not have to name the right one first. We can find the leak on a [water line](/services/water-main-repair) or run a [camera down the sewer](/services/sewer-inspection). Check the [current coupons](/coupons) before you book, or [ask for a free estimate](/contact).",
+      },
+      {
+        type: "callout",
+        title: "Water or sewage coming in now?",
+        text: "Call (206) 535-8460, any time of day or night if water or sewage is coming in now.",
+        phone: { label: "(206) 535-8460", href: "tel:+12065358460" },
+      },
+    ],
+    faqs: [
+      {
+        q: "Can a broken sewer line raise my water bill?",
+        a: "Not by itself. The meter counts water on its way in, and the sewer line only carries it away afterward. If your bill jumps, check the toilets first, then the water line.",
+      },
+      {
+        q: "Does brown water mean my water line is failing?",
+        a: "Not always. Seattle says an outage can stir up rust and sediment in the pipes. Run the cold water for a few minutes. If it does not clear, wait 1 to 2 hours and try again. Still discolored? Call (206) 386-1800.",
+      },
+      {
+        q: "Is a leaking water line an emergency?",
+        a: "It can be. A failing line can quickly flood a basement or undermine a foundation. Our emergency line is open 24/7.",
+      },
+      {
+        q: "Can either pipe be fixed without a trench across the yard?",
+        a: "Often, but not always. Lining forms a new pipe inside the old sewer line. Pipe bursting pulls a new pipe along the old one's path, and can suit sewer or water lines. Expect small access points, not zero digging. For a sewer job, see what moves the sewer line repair cost in Seattle.",
+      },
+    ],
+    faqTitle: "Common questions about water and sewer lines",
+  },
 ];
 
 export function getPostBySlug(slug: string) {
