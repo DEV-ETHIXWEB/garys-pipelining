@@ -2466,6 +2466,240 @@ export const posts: Post[] = [
     ],
     faqTitle: "Common questions about water and sewer lines",
   },
+  {
+    slug: "sewer-subcontractor-for-builders",
+    title: "Sewer Subcontractor for Builders: How Gary's Works With You",
+    metaTitle: "Sewer Subcontractor for Builders in Seattle",
+    metaDescription:
+      "Looking for a sewer subcontractor for builders in Seattle? See what Gary's takes on, how scheduling and pricing work, and what to check before you sign.",
+    excerpt:
+      "What Gary's takes on as a sewer subcontractor, how a first job gets scheduled, what you get in writing and how to check any sewer sub before you sign.",
+    category: "Contractor guide",
+    publishedAt: "2026-12-31",
+    cover: {
+      src: "/blog/sewer-subcontractor-for-builders/sewer-subcontractor-for-builders-cover.webp",
+      alt: "Cover graphic for a guide to hiring a sewer subcontractor for builders, showing a framed building with a sewer line running down to the public main",
+    },
+    shareImage: "/blog/sewer-subcontractor-for-builders/sewer-subcontractor-for-builders-share.jpg",
+    takeaways: [
+      "In Seattle, the pipe outside the building is the side sewer. It needs its own permit from Seattle Public Utilities.",
+      "Partner jobs get a flat, written estimate, a written workmanship warranty and a place at the front of the queue.",
+      "In Washington, using an unregistered sub is a gross misdemeanor, so check every sub on the state's Verify tool before you sign.",
+    ],
+    keywords: [
+      "sewer subcontractor for builders",
+      "contractor partnership",
+      "trenchless subcontractor",
+      "side sewer permit",
+      "pipe lining",
+      "pipe bursting",
+      "sewer inspection",
+    ],
+    relatedServices: ["trenchless-sewer-repair", "pipe-bursting", "sewer-inspection", "sewer-replacement", "hydro-jetting"],
+    relatedLocations: ["seattle-wa", "tukwila-wa", "renton-wa", "bellevue-wa", "tacoma-wa", "federal-way-wa"],
+    body: [
+      {
+        type: "p",
+        text: "The framing crew is booked and the plans are approved. Then you get to the sewer line, and nobody on your own crew does that work.",
+      },
+      {
+        type: "p",
+        text: "That is the gap a sewer subcontractor for builders fills. Here is what Gary's takes on, how a first job gets scheduled and what you get in writing. You will also see how to check any sewer sub before you sign.",
+      },
+      { type: "h2", id: "what-a-sewer-subcontractor-for-builders", text: "What a sewer subcontractor for builders takes on" },
+      {
+        type: "p",
+        text: "Start with where the work splits. In Seattle, the pipe outside the building is the [side sewer](https://www.seattle.gov/utilities/construction-resources/sewer-and-drainage/side-sewer-permits), and it runs all the way to the public main. Pipe inside the building counts as plumbing, which Public Health permits and inspects. The property owner is responsible for the whole side sewer, as our post on [who owns a side sewer in Seattle](/blog/side-sewer-seattle-who-owns-it) explains.",
+      },
+      {
+        type: "figure",
+        src: "/blog/sewer-subcontractor-for-builders/side-sewer-scope-on-a-new-build.webp",
+        alt: "Cutaway of a Seattle building site showing plumbing inside the building, the side sewer outside it, the street and the public sewer main, with the permit for each part",
+        caption: "In Seattle, the pipe outside the building is the side sewer, and it has its own permit.",
+      },
+      {
+        type: "p",
+        text: "We regularly work as a trenchless and drain subcontractor under general contractors, builders and plumbing companies. Trenchless means the pipe is fixed or replaced without a long open trench. You can hand us:",
+      },
+      {
+        type: "p",
+        text: "**Rough-in and tie-ins.** This is the underground pipe for a new build and its connections.",
+      },
+      {
+        type: "p",
+        text: "**A check of the old pipe.** Keeping an existing line? A [sewer inspection](/services/sewer-inspection) records it on video and locates each defect to the foot.",
+      },
+      {
+        type: "p",
+        text: "**Pipe lining.** We cure a new pipe inside the old one, working from 1 or 2 access points. See [trenchless sewer repair](/services/trenchless-sewer-repair).",
+      },
+      {
+        type: "p",
+        text: "**Pipe bursting.** If the old pipe is too damaged to line, [pipe bursting](/services/pipe-bursting) pulls a new one along the same path from 2 small access pits. Our guide to [pipe bursting vs pipe lining](/blog/pipe-bursting-vs-pipe-lining) shows how we choose.",
+      },
+      {
+        type: "p",
+        text: "**Hydro jetting.** High-pressure water [cleans the full width of the pipe](/services/hydro-jetting). Our trailer and truck units are rated up to 4,000 PSI.",
+      },
+      {
+        type: "p",
+        text: "Trenchless does not suit every site. Other utilities may be in the way, or the line may be very shallow. In that case, we price an open-cut [sewer replacement](/services/sewer-replacement) and give you a written estimate before digging starts.",
+      },
+      { type: "h2", id: "how-your-first-job-gets-scheduled", text: "How your first job gets scheduled" },
+      {
+        type: "p",
+        text: "Our [contractor partnership](/contractor-partnership) has 5 steps:",
+      },
+      {
+        type: "p",
+        text: "**Send a request.** Tell us about your company and the work you need help with. You can attach a plan as a PDF, JPG, PNG or DWG file, up to 10 MB.",
+      },
+      {
+        type: "p",
+        text: "**Have a short call.** We typically respond within 1 business day. On the call, we ask about your project types, volume and timelines.",
+      },
+      {
+        type: "p",
+        text: "**Go through your workflow.** We fit our process to the way your team already works.",
+      },
+      {
+        type: "p",
+        text: "**Meet your contact.** You get a direct line to 1 person who knows your account.",
+      },
+      {
+        type: "p",
+        text: "**Book the job.** Partner jobs move to the front of the queue.",
+      },
+      {
+        type: "p",
+        text: "If something breaks and cannot wait for a scheduled visit, partners get priority access to our 24/7 emergency line.",
+      },
+      {
+        type: "figure",
+        src: "/blog/sewer-subcontractor-for-builders/contractor-partnership-5-steps.webp",
+        alt: "The 5 steps from a partnership request to the first scheduled job, next to what contractor partners get",
+        caption: "The 5 steps from your request to your first job.",
+      },
+      { type: "h2", id: "pricing-what-you-get-in-writing", text: "Pricing: what you get in writing" },
+      {
+        type: "p",
+        text: "You get a flat, written estimate, with no surprise change orders on your invoice. Partner work also comes with a written workmanship warranty.",
+      },
+      {
+        type: "p",
+        text: "We do not list a set trade discount on our website. Pricing is built to scale with repeat work, so tell us how many jobs you expect in a year and ask what that does to your rate.",
+      },
+      {
+        type: "p",
+        text: "Comparing bids? Ask every sewer sub the same 4 questions:",
+      },
+      {
+        type: "p",
+        text: "Is the permit in the price, and who applies for it?",
+      },
+      {
+        type: "p",
+        text: "Who digs, backfills and restores the surface?",
+      },
+      {
+        type: "p",
+        text: "Is a camera check included, before and after the work?",
+      },
+      {
+        type: "p",
+        text: "What would change the number, and who has to approve it?",
+      },
+      {
+        type: "p",
+        text: "Our post on [sewer line repair cost in Seattle](/blog/sewer-line-repair-cost-seattle) covers what moves a price up or down.",
+      },
+      { type: "h2", id: "job-records-you-can-pass-to", text: "Job records you can pass to your client" },
+      {
+        type: "p",
+        text: "We take photos and video at each stage, so you can show your client what was done. If the job includes a camera inspection, you also get the footage and a plain written report. Here is [what a sewer camera inspection shows](/blog/sewer-camera-inspection-seattle).",
+      },
+      { type: "h2", id: "check-any-sewer-sub-before-you", text: "Check any sewer sub before you sign" },
+      {
+        type: "p",
+        text: "In Washington, it is a gross misdemeanor for a contractor to [subcontract to or use an unregistered contractor](https://app.leg.wa.gov/rcw/default.aspx?cite=18.27.020). There is a limited exception if the sub was registered when you signed. Look up every sub, including us:",
+      },
+      {
+        type: "p",
+        text: "**Registration.** The state's [Verify tool](https://lni.wa.gov/Verify) shows whether a contractor's registration is active.",
+      },
+      {
+        type: "p",
+        text: "**Workers' comp.** The same tool shows whether the account is active and paid up. Labor & Industries (L&I) warns that a general contractor [could be held responsible](https://lni.wa.gov/forms-publications/F262-262-000.pdf) for a sub's unpaid premiums.",
+      },
+      {
+        type: "p",
+        text: "**Alerts.** File a tracking request with L&I. For 1 year, it will send you a letter if the sub fails to pay premiums or renew its registration.",
+      },
+      {
+        type: "p",
+        text: "Our license number is GARYSPC881RE. On December 31, 2026, [our state record](https://secure.lni.wa.gov/verify/Detail.aspx?UBI=603247793&LIC=GARYSPC881RE&SAW=) showed an active registration and a workers' comp account marked current. Check again on the day you sign.",
+      },
+      { type: "h2", id: "put-the-sewer-permits-on-your", text: "Put the sewer permits on your schedule" },
+      {
+        type: "p",
+        text: "These are Seattle's rules, plus the state law on digging. If your site is in another city, ask its permit office what applies.",
+      },
+      {
+        type: "p",
+        text: "**Construction permit first.** Seattle Public Utilities [cannot issue a side sewer permit](https://www.seattle.gov/utilities/construction-resources/sewer-and-drainage/side-sewer-permits) for new construction until the construction permit is issued. It then processes a complete application within 3 business days.",
+      },
+      {
+        type: "p",
+        text: "**Watch for the design review.** If your project disturbs 750 square feet of land or more, the city now [reviews the sewer design](https://buildingconnections.seattle.gov/2026/09/01/seattle-public-utilities-launches-updated-sanitary-and-side-sewer-review/) alongside the building permit. Send those comments to your sewer sub early.",
+      },
+      {
+        type: "p",
+        text: "**Street work is separate.** Digging or staging equipment in the public right-of-way also needs a [Seattle Department of Transportation permit](https://seattlegov.zendesk.com/hc/en-us/articles/360059441134-How-Do-I-Apply-for-a-Street-Use-Side-Sewer-Permit).",
+      },
+      {
+        type: "p",
+        text: "**Contact 811 before digging.** State law asks for [2 to 10 full business days](https://app.leg.wa.gov/RCW/default.aspx?cite=19.122.030) of notice. Digging has to wait until the utilities have marked their lines and responded. The marks expire 45 calendar days after the notice.",
+      },
+      {
+        type: "p",
+        text: "**Leave time for the test.** Seattle requires a pressure test on new sewer pipe longer than 10 feet. The line must be under test when the inspector arrives and hold for at least 10 minutes with no leaks.",
+      },
+      {
+        type: "figure",
+        src: "/blog/sewer-subcontractor-for-builders/side-sewer-permit-steps-seattle.webp",
+        alt: "4 things to plan around on a Seattle build: construction permit, side sewer permit, 811 notice and pressure test, plus a separate permit for street work",
+        caption: "What Seattle and state law ask for before you dig and once the pipe is in.",
+      },
+      { type: "h2", id: "send-us-the-plans-before-you", text: "Send us the plans before you set the sewer date" },
+      {
+        type: "p",
+        text: "Gary's Pipelining and Drain Cleaning is based in Tukwila and works across Seattle, Tacoma, Bellevue, Renton and Federal Way. Tell us what you are building and when you need the pipe in the ground. You can [submit a partnership request](/contractor-partnership) online with your plans attached.",
+      },
+      {
+        type: "p",
+        text: "Or call (206) 535-8460 and ask about contractor work.",
+      },
+    ],
+    faqs: [
+      {
+        q: "Who pulls the side sewer permit?",
+        a: "When we replace a sewer line that needs a permit, we pull and manage it as part of the job. On a new build, settle it in writing first. Seattle says anyone can apply, including the owner, the builder or the side sewer contractor. If your job reaches the street, email SideSewerInfo@seattle.gov to confirm who can do that work.",
+      },
+      {
+        q: "Is there a minimum project size?",
+        a: "No. We work on everything from a repair in a single rental unit to commercial and municipal projects with several phases.",
+      },
+      {
+        q: "Do you take jobs outside Seattle?",
+        a: "Yes. We serve the greater Seattle area across King and Pierce counties. If your project is farther out, ask us and we will tell you if it is a fit.",
+      },
+      {
+        q: "Can 1 account cover several offices?",
+        a: "Yes. A single partnership account can cover several offices, properties or regional teams, all with the same contact.",
+      },
+    ],
+    faqTitle: "Common questions from builders",
+  },
 ];
 
 export function getPostBySlug(slug: string) {

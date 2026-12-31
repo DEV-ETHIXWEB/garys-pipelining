@@ -78,7 +78,7 @@ export const services: Service[] = [
       },
       {
         q: "Does side sewer work in Seattle need a permit?",
-        a: "Side sewer work in Seattle is permitted by the Seattle Department of Construction and Inspections (SDCI). The permit covers work on private property and in the public right-of-way, and work in the right-of-way also needs a separate SDOT permit.",
+        a: "Side sewer work in Seattle is permitted by Seattle Public Utilities (SPU), which took over side sewer permits from SDCI in October 2025. The permit covers work on private property and in the public right-of-way, and work in the right-of-way also needs a separate SDOT permit.",
       },
     ],
     relatedSlugs: ["pipe-bursting", "sewer-inspection", "sewer-replacement"],
