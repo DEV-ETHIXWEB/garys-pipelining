@@ -2700,6 +2700,224 @@ export const posts: Post[] = [
     ],
     faqTitle: "Common questions from builders",
   },
+  {
+    slug: "rooter-service-vs-sewer-camera-inspection",
+    title: "Rooter Service vs Sewer Camera Inspection: Which First?",
+    metaTitle: "Rooter Service vs Sewer Camera Inspection: Which First?",
+    metaDescription:
+      "Rooter service vs sewer camera inspection: clear a backed-up line first, but if the same clog keeps coming back, look inside before you pay to clear it.",
+    excerpt:
+      "Backed up now, or clogged again? Clear a blocked line first, but when the same clog keeps coming back, look inside the pipe before you pay to clear it again.",
+    category: "Homeowner guide",
+    publishedAt: "2027-01-01",
+    cover: {
+      src: "/blog/rooter-service-vs-sewer-camera-inspection/rooter-service-vs-sewer-camera-inspection-cover.webp",
+      alt: "Cover graphic for a Seattle guide to rooter service vs sewer camera inspection, showing a cable clearing a clog and a camera screen showing a cracked pipe",
+    },
+    shareImage: "/blog/rooter-service-vs-sewer-camera-inspection/rooter-service-vs-sewer-camera-inspection-share.jpg",
+    takeaways: [
+      "If the line is backed up right now, clear it first. A camera cannot see inside a pipe full of water.",
+      "If it drains but the same clog keeps coming back, get a camera inspection before you pay to clear it again.",
+      "Seattle Public Utilities says to get the cause and the location of a blockage in writing, signed and dated.",
+    ],
+    keywords: [
+      "rooter service vs sewer camera inspection",
+      "rooter service",
+      "sewer camera inspection",
+      "drain special",
+      "main sewer clog",
+      "side sewer",
+      "hydro jetting",
+    ],
+    relatedServices: ["rooter-service", "sewer-inspection", "drain-cleaning", "hydro-jetting", "trenchless-sewer-repair"],
+    relatedLocations: ["seattle-wa", "tukwila-wa", "renton-wa", "bellevue-wa", "tacoma-wa", "federal-way-wa"],
+    body: [
+      {
+        type: "p",
+        text: "The main sewer line was cleared a few months ago. Tonight the shower is filling up again, and there is a coupon on the fridge for a cheap drain special.",
+      },
+      {
+        type: "p",
+        text: "Do you book the same job again, or pay someone to look inside the pipe? With rooter service vs sewer camera inspection, the order matters. If the line is backed up right now, clear it first. If it drains but the clog keeps coming back, get the camera in before you pay to clear it again.",
+      },
+      { type: "h2", id: "what-each-one-does", text: "Rooter service vs sewer camera inspection: what each one does" },
+      {
+        type: "p",
+        text: "One moves the clog. The other shows you the pipe.",
+      },
+      {
+        type: "p",
+        text: "**Rooter service.** A [rooter machine](/services/rooter-service) feeds a motorized cable with a rotating cutting head down the line to break up the blockage. We check that water moves freely before we finish. It gets the line draining again, but it does not show you the inside of the pipe.",
+      },
+      {
+        type: "p",
+        text: "**Sewer camera inspection.** A [camera](/services/sewer-inspection) travels the full length of the line, records it on video and locates each problem to the foot. You get the footage and a plain written report. It does not clear anything.",
+      },
+      { type: "h2", id: "backed-up-right-now", text: "Backed up right now? Clear the line first" },
+      {
+        type: "p",
+        text: "It sounds backward to clear a pipe before anyone knows what is wrong with it. Seattle Public Utilities (SPU) gives the reason in its [sewer troubleshooting guide](https://www.seattle.gov/documents/Departments/SPU/Services/DrainageSewer/TroubleshootingYourSewerProblem.pdf): cameras cannot see under water. If the line is blocked and not draining, the camera cannot see inside the pipe.",
+      },
+      {
+        type: "p",
+        text: "Once the blockage is cleared, the same camera can show what condition the pipe is in and where the next problem might turn up.",
+      },
+      {
+        type: "figure",
+        src: "/blog/rooter-service-vs-sewer-camera-inspection/sewer-camera-blocked-vs-cleared-line.webp",
+        alt: "A sewer camera in a blocked pipe full of water, where it cannot see, next to the same camera in a cleared pipe, where it shows buildup and a crack",
+        caption: "Clear the line first and the camera has something to look at.",
+      },
+      {
+        type: "p",
+        text: "If sewage is coming up, stop using water and keep people away from it. SPU also says to [turn off the power](https://www.seattle.gov/utilities/your-services/sewer-and-drainage/side-sewers/backups). Only do that if you can reach the panel without stepping in water. Your side sewer is the pipe from your house to the public main. Before anyone clears a blocked one, SPU says to call Puget Sound Energy at 1 (888) 225-5773 so a gas line is not damaged.",
+      },
+      { type: "h2", id: "when-rooter-service-is-enough", text: "When rooter service is enough" },
+      {
+        type: "p",
+        text: "[Cabling](/services/drain-cleaning), the job a rooter machine does, is fast and effective on a single clog in 1 place. It may be all you need when:",
+      },
+      {
+        type: "p",
+        text: "**It is the first time.** The line has not backed up before.",
+      },
+      {
+        type: "p",
+        text: "**You know what caused it.** SPU lists grease, tree roots and flushed items other than toilet paper as common reasons for a blockage. If someone flushed wipes, you have a likely answer.",
+      },
+      {
+        type: "p",
+        text: "**It stays clear.** Weeks later, everything still drains the way it should.",
+      },
+      { type: "h2", id: "when-a-clog-keeps-coming-back", text: "When a clog that keeps coming back needs a camera" },
+      {
+        type: "p",
+        text: "A cable opens a path through the clog. It does not repair the pipe around it. Look inside first when:",
+      },
+      {
+        type: "p",
+        text: "**The same line has clogged again.** This is when we recommend a camera inspection, so you fix the cause and not just the symptom.",
+      },
+      {
+        type: "p",
+        text: "**Several drains are slow at once.** That can point to the main line. Our post on the [8 signs of a failing sewer line](/blog/signs-failing-sewer-line-seattle) covers the rest.",
+      },
+      {
+        type: "p",
+        text: "**You have been quoted for a bigger job.** Ask to see the footage before you agree to lining or a new pipe. On a repair, we start with the camera too.",
+      },
+      {
+        type: "figure",
+        src: "/blog/rooter-service-vs-sewer-camera-inspection/rooter-or-camera-which-first.webp",
+        alt: "3 sewer clog situations and what comes first: rooter for a line that is backed up now, rooter may be enough for a first clog, camera for a clog that keeps coming back",
+        caption: "What is happening right now decides which one you book.",
+      },
+      {
+        type: "p",
+        text: "Backed up now, and it has happened before? Do both. Clear the line first, then put the camera down it.",
+      },
+      {
+        type: "p",
+        text: "What the camera finds decides the fix:",
+      },
+      {
+        type: "p",
+        text: "**Grease or scale on the pipe wall.** A cable often leaves it behind, and the same clog can return in a few months. [Hydro jetting](/services/hydro-jetting) scours it off. See how [jetting compares with snaking](/blog/hydro-jetting-vs-snaking-seattle).",
+      },
+      {
+        type: "p",
+        text: "**Cracks or shifted joints.** Clearing the line does not close them. [Lining](/services/trenchless-sewer-repair) forms a new pipe inside the old one.",
+      },
+      {
+        type: "p",
+        text: "**A collapsed or badly sagging section.** This may need [pipe bursting](/services/pipe-bursting), which pulls a new pipe along the same path.",
+      },
+      {
+        type: "p",
+        text: "Our guide to [what a sewer camera inspection shows](/blog/sewer-camera-inspection-seattle) goes through each of these. If the cause is roots, read [why they come back](/blog/tree-roots-sewer-line-seattle).",
+      },
+      { type: "h2", id: "read-the-small-print-on-a-drain-special", text: "Read the small print on a cheap drain special" },
+      {
+        type: "p",
+        text: "A drain special can be a fair price for 1 task. Ours is an example. On January 1, 2027, the drain cleaning offer on our [coupons page](/coupons) covered cable clearing only, from an accessible cleanout. A cleanout is the capped pipe that gives a crew a way into your line. An offer like that suits a single clog, but it is not a diagnosis.",
+      },
+      {
+        type: "p",
+        text: "SPU says to get [answers in writing](https://www.seattle.gov/documents/Departments/SPU/Services/DrainageSewer/TroubleshootingYourSewerProblem.pdf) at the time of service, signed and dated. These questions come from its guide:",
+      },
+      {
+        type: "p",
+        text: "**What caused the blockage?** Have them write down the probable cause.",
+      },
+      {
+        type: "p",
+        text: "**Where was it?** Ask for the distance in feet along the line, and a mark on the ground.",
+      },
+      {
+        type: "p",
+        text: "**Does your cable reach the public main?** In Seattle, your side sewer runs all the way there.",
+      },
+      {
+        type: "p",
+        text: "**Can I have a copy of the inspection video?** If a camera is part of the job, put the copy in the bid.",
+      },
+      {
+        type: "p",
+        text: "Keep the answers. If the clog comes back, the next crew knows where to look.",
+      },
+      {
+        type: "figure",
+        src: "/blog/rooter-service-vs-sewer-camera-inspection/drain-special-questions-to-ask.webp",
+        alt: "4 questions to ask a rooter crew, next to 3 things to check before you book a drain special",
+        caption: "Get these answers in writing, and check what the offer covers before you book.",
+      },
+      { type: "h2", id: "what-they-cost-in-seattle", text: "What rooter service and a camera cost in Seattle" },
+      {
+        type: "p",
+        text: "[Angi's Seattle guide](https://www.angi.com/articles/how-much-does-drain-cleaning-cost/wa/seattle), updated in February 2026, puts a simple main sewer clog at $300 to $500 to clear. SPU's [sewer pipe guide](https://www.seattle.gov/documents/Departments/SPU/Services/DrainageSewer/SPU_Taking-Care-of-Your-Sewer-Pipe.pdf) says a video inspection generally costs $230 to $845, depending on the condition of the pipe. That guide has no date on it.",
+      },
+      {
+        type: "p",
+        text: "[Angi's camera guide](https://www.angi.com/articles/sewer-camera-inspection-cost/wa/seattle), updated in May 2026, goes higher. It lists $440 to $870 for an HD camera and an average of $1,781 in Seattle. Treat all of these as ballpark figures, not a quote.",
+      },
+      {
+        type: "p",
+        text: "At Angi's prices, clearing the same line twice costs $600 to $1,000, and you still have not seen the pipe.",
+      },
+      {
+        type: "p",
+        text: "Our estimates are free. Our [coupons](/coupons) change every month, and on January 1, 2027, they included 1 for drain cleaning and 1 for a camera inspection. Check them before you book. If the camera finds damage, see what moves [sewer line repair cost in Seattle](/blog/sewer-line-repair-cost-seattle).",
+      },
+      { type: "h2", id: "find-out-why-it-keeps-coming-back", text: "Find out why it keeps coming back" },
+      {
+        type: "p",
+        text: "Gary's Pipelining and Drain Cleaning is based in Tukwila and works across Seattle, Tacoma, Bellevue, Renton and Federal Way. If your line is backed up, ask for [rooter service](/services/rooter-service). If it drains but keeps clogging, ask for a [sewer inspection](/services/sewer-inspection). It helps to tell us when the line was last cleared and what the crew found.",
+      },
+      {
+        type: "p",
+        text: "Call (206) 535-8460 for a free estimate, or any time of day or night if a line is backing up now.",
+      },
+    ],
+    faqs: [
+      {
+        q: "Is rooter service the same as snaking a drain?",
+        a: "It is the same idea on a bigger scale. A rooter machine is motorized, with more torque and a wider range of cutting heads than a handheld snake.",
+      },
+      {
+        q: "Do I need to be home for a camera inspection?",
+        a: "Not always. We need access to a cleanout or another way into the line, and we can send the video report to you.",
+      },
+      {
+        q: "How often should I have my side sewer inspected?",
+        a: "SPU recommends at least every 8 to 10 years, or at least every 2 to 3 years if large trees or shrubs grow near the pipe.",
+      },
+      {
+        q: "Do I have to book the repair with whoever runs the camera?",
+        a: "Not with us. We go through the footage and the realistic options, and there is no obligation to book. SPU suggests getting at least 3 written bids before you hire anyone.",
+      },
+    ],
+    faqTitle: "Common questions about rooters and sewer cameras",
+  },
 ];
 
 export function getPostBySlug(slug: string) {
